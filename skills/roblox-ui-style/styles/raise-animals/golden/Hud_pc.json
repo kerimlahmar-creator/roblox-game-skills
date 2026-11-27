@@ -1,0 +1,1351 @@
+{
+ "name": "Hud_pc",
+ "theme": "skills/roblox-ui-style/styles/raise-animals/theme.json",
+ "resolution": [
+  1280,
+  720
+ ],
+ "kind": "hud",
+ "children": [
+  {
+   "type": "frame",
+   "name": "Menu",
+   "transparent": true,
+   "size": [
+    0,
+    158,
+    0,
+    298
+   ],
+   "pos": [
+    0,
+    8,
+    0,
+    223
+   ],
+   "layout": {
+    "type": "list",
+    "dir": "y",
+    "gap": 10,
+    "align": "start"
+   },
+   "children": [
+    {
+     "type": "frame",
+     "name": "PopRoom",
+     "transparent": true,
+     "size": [
+      0,
+      158,
+      0,
+      16
+     ]
+    },
+    {
+     "type": "button",
+     "name": "Store",
+     "colour": "hdrBlue",
+     "size": [
+      0,
+      158,
+      0,
+      47
+     ],
+     "children": [
+      {
+       "type": "frame",
+       "name": "IconSlot",
+       "transparent": true,
+       "size": [
+        0,
+        44,
+        0,
+        44
+       ],
+       "overhang": true,
+       "z": 3,
+       "pos": [
+        0.5,
+        0,
+        0,
+        -22
+       ],
+       "anchor": [
+        0.5,
+        0
+       ]
+      },
+      {
+       "type": "label",
+       "text": "Store",
+       "size": [
+        1,
+        -16,
+        0,
+        26
+       ],
+       "textColour": "onDark",
+       "align": "center",
+       "textScale": 0.8,
+       "textStroke": 3,
+       "pos": [
+        0.5,
+        0,
+        0.5,
+        0
+       ],
+       "anchor": [
+        0.5,
+        0.5
+       ]
+      }
+     ],
+     "opens": "Store",
+     "depth": 0,
+     "corner": 2,
+     "lip": {
+      "height": 4,
+      "colour": "#21549B"
+     },
+     "rim": {
+      "width": 3,
+      "colour": "#FFFFFF",
+      "alpha": 0.6
+     },
+     "sheen": {
+      "image": "gloss",
+      "colour": "#DAEFFB",
+      "alpha": 0.8
+     },
+     "pattern": {
+      "name": "studs",
+      "colour": "#FFFFFF",
+      "opacity": 0.13,
+      "tile": 24
+     },
+     "shine": true
+    },
+    {
+     "type": "button",
+     "name": "Play",
+     "colour": "cardOrange",
+     "size": [
+      0,
+      158,
+      0,
+      47
+     ],
+     "children": [
+      {
+       "type": "frame",
+       "name": "IconSlot",
+       "transparent": true,
+       "size": [
+        0,
+        44,
+        0,
+        44
+       ],
+       "overhang": true,
+       "z": 3,
+       "pos": [
+        0.5,
+        0,
+        0,
+        -22
+       ],
+       "anchor": [
+        0.5,
+        0
+       ]
+      },
+      {
+       "type": "label",
+       "text": "Play",
+       "size": [
+        1,
+        -16,
+        0,
+        26
+       ],
+       "textColour": "onDark",
+       "align": "center",
+       "textScale": 0.8,
+       "textStroke": 3,
+       "pos": [
+        0.5,
+        0,
+        0.5,
+        0
+       ],
+       "anchor": [
+        0.5,
+        0.5
+       ]
+      }
+     ],
+     "opens": "Play",
+     "depth": 0,
+     "corner": 2,
+     "lip": {
+      "height": 4,
+      "colour": "#9E4E1F"
+     },
+     "rim": {
+      "width": 3,
+      "colour": "#FFFFFF",
+      "alpha": 0.6
+     },
+     "sheen": {
+      "image": "gloss",
+      "colour": "#FFEAD7",
+      "alpha": 0.8
+     },
+     "pattern": {
+      "name": "studs",
+      "colour": "#FFFFFF",
+      "opacity": 0.13,
+      "tile": 24
+     },
+     "shine": true
+    },
+    {
+     "type": "frame",
+     "name": "Tiles",
+     "transparent": true,
+     "size": [
+      0,
+      158,
+      0,
+      158
+     ],
+     "layout": {
+      "type": "grid",
+      "cell": [
+       74,
+       74
+      ],
+      "gap": 10,
+      "cols": 2
+     },
+     "children": [
+      {
+       "type": "button",
+       "name": "Upgrade",
+       "colour": "hdrGreen",
+       "size": [
+        0,
+        74,
+        0,
+        74
+       ],
+       "children": [
+        {
+         "type": "frame",
+         "name": "IconSlot",
+         "transparent": true,
+         "size": [
+          0,
+          45,
+          0,
+          45
+         ],
+         "pos": [
+          0.5,
+          0,
+          0,
+          2
+         ],
+         "anchor": [
+          0.5,
+          0
+         ],
+         "overhang": true
+        }
+       ],
+       "aspect": 1.0,
+       "opens": "Upgrade",
+       "text": "Upgrade",
+       "textScale": 0.74,
+       "captionSize": [
+        1,
+        -10,
+        0,
+        20
+       ],
+       "captionPos": [
+        0.5,
+        0,
+        0.5,
+        0
+       ],
+       "captionAnchor": [
+        0.5,
+        0.5
+       ],
+       "depth": 0,
+       "corner": 2,
+       "lip": {
+        "height": 4,
+        "colour": "#509C30"
+       },
+       "rim": {
+        "width": 3,
+        "colour": "#FFFFFF",
+        "alpha": 0.6
+       },
+       "sheen": {
+        "image": "split",
+        "colour": "#FFFFFF",
+        "alpha": 0.28
+       },
+       "pattern": {
+        "name": "studs",
+        "colour": "#FFFFFF",
+        "opacity": 0.22,
+        "tile": 37.0
+       },
+       "shine": true
+      },
+      {
+       "type": "button",
+       "name": "Lasso",
+       "colour": "cardTan",
+       "size": [
+        0,
+        74,
+        0,
+        74
+       ],
+       "children": [
+        {
+         "type": "frame",
+         "name": "IconSlot",
+         "transparent": true,
+         "size": [
+          0,
+          45,
+          0,
+          45
+         ],
+         "pos": [
+          0.5,
+          0,
+          0,
+          2
+         ],
+         "anchor": [
+          0.5,
+          0
+         ],
+         "overhang": true
+        }
+       ],
+       "aspect": 1.0,
+       "opens": "Lasso",
+       "text": "Lasso",
+       "textScale": 0.74,
+       "captionSize": [
+        1,
+        -10,
+        0,
+        20
+       ],
+       "captionPos": [
+        0.5,
+        0,
+        0.5,
+        0
+       ],
+       "captionAnchor": [
+        0.5,
+        0.5
+       ],
+       "depth": 0,
+       "corner": 2,
+       "lip": {
+        "height": 4,
+        "colour": "#482B0B"
+       },
+       "rim": {
+        "width": 3,
+        "colour": "#FFFFFF",
+        "alpha": 0.6
+       },
+       "sheen": {
+        "image": "split",
+        "colour": "#FFFFFF",
+        "alpha": 0.28
+       },
+       "pattern": {
+        "name": "studs",
+        "colour": "#FFFFFF",
+        "opacity": 0.22,
+        "tile": 37.0
+       },
+       "shine": true
+      },
+      {
+       "type": "button",
+       "name": "Skills",
+       "colour": "hdrPurple",
+       "size": [
+        0,
+        74,
+        0,
+        74
+       ],
+       "children": [
+        {
+         "type": "frame",
+         "name": "IconSlot",
+         "transparent": true,
+         "size": [
+          0,
+          45,
+          0,
+          45
+         ],
+         "pos": [
+          0.5,
+          0,
+          0,
+          2
+         ],
+         "anchor": [
+          0.5,
+          0
+         ],
+         "overhang": true
+        },
+        {
+         "type": "panel",
+         "name": "Badge",
+         "colour": "badge",
+         "corner": 0.5,
+         "size": [
+          0,
+          22,
+          0,
+          22
+         ],
+         "pos": [
+          1,
+          6,
+          0,
+          -6
+         ],
+         "anchor": [
+          1,
+          0
+         ],
+         "z": 4,
+         "shadow": false,
+         "overhang": true,
+         "children": [
+          {
+           "type": "label",
+           "text": "5",
+           "size": [
+            1,
+            0,
+            1,
+            0
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.78,
+           "textStroke": 2,
+           "name": "Count",
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ]
+          }
+         ]
+        }
+       ],
+       "aspect": 1.0,
+       "text": "Skills",
+       "textScale": 0.74,
+       "captionSize": [
+        1,
+        -10,
+        0,
+        20
+       ],
+       "captionPos": [
+        0.5,
+        0,
+        0.5,
+        0
+       ],
+       "captionAnchor": [
+        0.5,
+        0.5
+       ],
+       "depth": 0,
+       "corner": 2,
+       "lip": {
+        "height": 4,
+        "colour": "#46078D"
+       },
+       "rim": {
+        "width": 3,
+        "colour": "#FFFFFF",
+        "alpha": 0.6
+       },
+       "sheen": {
+        "image": "split",
+        "colour": "#FFFFFF",
+        "alpha": 0.28
+       },
+       "pattern": {
+        "name": "studs",
+        "colour": "#FFFFFF",
+        "opacity": 0.22,
+        "tile": 37.0
+       },
+       "shine": true
+      },
+      {
+       "type": "button",
+       "name": "Index",
+       "colour": "cardCrimson",
+       "size": [
+        0,
+        74,
+        0,
+        74
+       ],
+       "children": [
+        {
+         "type": "frame",
+         "name": "IconSlot",
+         "transparent": true,
+         "size": [
+          0,
+          45,
+          0,
+          45
+         ],
+         "pos": [
+          0.5,
+          0,
+          0,
+          2
+         ],
+         "anchor": [
+          0.5,
+          0
+         ],
+         "overhang": true
+        },
+        {
+         "type": "panel",
+         "name": "Badge",
+         "colour": "badge",
+         "corner": 0.5,
+         "size": [
+          0,
+          22,
+          0,
+          22
+         ],
+         "pos": [
+          1,
+          6,
+          0,
+          -6
+         ],
+         "anchor": [
+          1,
+          0
+         ],
+         "z": 4,
+         "shadow": false,
+         "overhang": true,
+         "children": [
+          {
+           "type": "label",
+           "text": "3",
+           "size": [
+            1,
+            0,
+            1,
+            0
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.78,
+           "textStroke": 2,
+           "name": "Count",
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ]
+          }
+         ]
+        }
+       ],
+       "aspect": 1.0,
+       "opens": "Index",
+       "text": "Index",
+       "textScale": 0.74,
+       "captionSize": [
+        1,
+        -10,
+        0,
+        20
+       ],
+       "captionPos": [
+        0.5,
+        0,
+        0.5,
+        0
+       ],
+       "captionAnchor": [
+        0.5,
+        0.5
+       ],
+       "depth": 0,
+       "corner": 2,
+       "lip": {
+        "height": 4,
+        "colour": "#6E1332"
+       },
+       "rim": {
+        "width": 3,
+        "colour": "#FFFFFF",
+        "alpha": 0.6
+       },
+       "sheen": {
+        "image": "split",
+        "colour": "#FFFFFF",
+        "alpha": 0.28
+       },
+       "pattern": {
+        "name": "studs",
+        "colour": "#FFFFFF",
+        "opacity": 0.22,
+        "tile": 37.0
+       },
+       "shine": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "frame",
+   "name": "Side",
+   "transparent": true,
+   "size": [
+    0,
+    74,
+    0,
+    326
+   ],
+   "pos": [
+    1,
+    -8,
+    0,
+    232
+   ],
+   "anchor": [
+    1,
+    0
+   ],
+   "layout": {
+    "type": "grid",
+    "cell": [
+     74,
+     74
+    ],
+    "gap": 10,
+    "cols": 1
+   },
+   "children": [
+    {
+     "type": "button",
+     "name": "Pass",
+     "colour": "hdrPurple",
+     "size": [
+      0,
+      74,
+      0,
+      74
+     ],
+     "children": [
+      {
+       "type": "frame",
+       "name": "IconSlot",
+       "transparent": true,
+       "size": [
+        0,
+        45,
+        0,
+        45
+       ],
+       "pos": [
+        0.5,
+        0,
+        0,
+        2
+       ],
+       "anchor": [
+        0.5,
+        0
+       ],
+       "overhang": true
+      }
+     ],
+     "aspect": 1.0,
+     "text": "Pass",
+     "textScale": 0.74,
+     "captionSize": [
+      1,
+      -10,
+      0,
+      20
+     ],
+     "captionPos": [
+      0.5,
+      0,
+      0.5,
+      0
+     ],
+     "captionAnchor": [
+      0.5,
+      0.5
+     ],
+     "depth": 0,
+     "corner": 2,
+     "lip": {
+      "height": 4,
+      "colour": "#46078D"
+     },
+     "rim": {
+      "width": 3,
+      "colour": "#FFFFFF",
+      "alpha": 0.6
+     },
+     "sheen": {
+      "image": "split",
+      "colour": "#FFFFFF",
+      "alpha": 0.28
+     },
+     "pattern": {
+      "name": "studs",
+      "colour": "#FFFFFF",
+      "opacity": 0.22,
+      "tile": 37.0
+     },
+     "shine": true
+    },
+    {
+     "type": "button",
+     "name": "Tasks",
+     "colour": "hdrBlue",
+     "size": [
+      0,
+      74,
+      0,
+      74
+     ],
+     "children": [
+      {
+       "type": "frame",
+       "name": "IconSlot",
+       "transparent": true,
+       "size": [
+        0,
+        45,
+        0,
+        45
+       ],
+       "pos": [
+        0.5,
+        0,
+        0,
+        2
+       ],
+       "anchor": [
+        0.5,
+        0
+       ],
+       "overhang": true
+      },
+      {
+       "type": "panel",
+       "name": "Badge",
+       "colour": "badge",
+       "corner": 0.5,
+       "size": [
+        0,
+        22,
+        0,
+        22
+       ],
+       "pos": [
+        1,
+        6,
+        0,
+        -6
+       ],
+       "anchor": [
+        1,
+        0
+       ],
+       "z": 4,
+       "shadow": false,
+       "overhang": true,
+       "children": [
+        {
+         "type": "label",
+         "text": "1",
+         "size": [
+          1,
+          0,
+          1,
+          0
+         ],
+         "textColour": "onDark",
+         "align": "center",
+         "textScale": 0.78,
+         "textStroke": 2,
+         "name": "Count",
+         "pos": [
+          0.5,
+          0,
+          0.5,
+          0
+         ],
+         "anchor": [
+          0.5,
+          0.5
+         ]
+        }
+       ]
+      }
+     ],
+     "aspect": 1.0,
+     "text": "Tasks",
+     "textScale": 0.74,
+     "captionSize": [
+      1,
+      -10,
+      0,
+      20
+     ],
+     "captionPos": [
+      0.5,
+      0,
+      0.5,
+      0
+     ],
+     "captionAnchor": [
+      0.5,
+      0.5
+     ],
+     "depth": 0,
+     "corner": 2,
+     "lip": {
+      "height": 4,
+      "colour": "#21549B"
+     },
+     "rim": {
+      "width": 3,
+      "colour": "#FFFFFF",
+      "alpha": 0.6
+     },
+     "sheen": {
+      "image": "split",
+      "colour": "#FFFFFF",
+      "alpha": 0.28
+     },
+     "pattern": {
+      "name": "studs",
+      "colour": "#FFFFFF",
+      "opacity": 0.22,
+      "tile": 37.0
+     },
+     "shine": true
+    },
+    {
+     "type": "button",
+     "name": "Zoo",
+     "colour": "cardOrange",
+     "size": [
+      0,
+      74,
+      0,
+      74
+     ],
+     "children": [
+      {
+       "type": "frame",
+       "name": "IconSlot",
+       "transparent": true,
+       "size": [
+        0,
+        45,
+        0,
+        45
+       ],
+       "pos": [
+        0.5,
+        0,
+        0,
+        2
+       ],
+       "anchor": [
+        0.5,
+        0
+       ],
+       "overhang": true
+      }
+     ],
+     "aspect": 1.0,
+     "text": "Zoo",
+     "textScale": 0.74,
+     "captionSize": [
+      1,
+      -10,
+      0,
+      20
+     ],
+     "captionPos": [
+      0.5,
+      0,
+      0.5,
+      0
+     ],
+     "captionAnchor": [
+      0.5,
+      0.5
+     ],
+     "depth": 0,
+     "corner": 2,
+     "lip": {
+      "height": 4,
+      "colour": "#9E4E1F"
+     },
+     "rim": {
+      "width": 3,
+      "colour": "#FFFFFF",
+      "alpha": 0.6
+     },
+     "sheen": {
+      "image": "split",
+      "colour": "#FFFFFF",
+      "alpha": 0.28
+     },
+     "pattern": {
+      "name": "studs",
+      "colour": "#FFFFFF",
+      "opacity": 0.22,
+      "tile": 37.0
+     },
+     "shine": true
+    },
+    {
+     "type": "button",
+     "name": "Quests",
+     "colour": "cardCrimson",
+     "size": [
+      0,
+      74,
+      0,
+      74
+     ],
+     "children": [
+      {
+       "type": "frame",
+       "name": "IconSlot",
+       "transparent": true,
+       "size": [
+        0,
+        45,
+        0,
+        45
+       ],
+       "pos": [
+        0.5,
+        0,
+        0,
+        2
+       ],
+       "anchor": [
+        0.5,
+        0
+       ],
+       "overhang": true
+      }
+     ],
+     "aspect": 1.0,
+     "opens": "Quests",
+     "text": "Quests",
+     "textScale": 0.74,
+     "captionSize": [
+      1,
+      -10,
+      0,
+      20
+     ],
+     "captionPos": [
+      0.5,
+      0,
+      0.5,
+      0
+     ],
+     "captionAnchor": [
+      0.5,
+      0.5
+     ],
+     "depth": 0,
+     "corner": 2,
+     "lip": {
+      "height": 4,
+      "colour": "#6E1332"
+     },
+     "rim": {
+      "width": 3,
+      "colour": "#FFFFFF",
+      "alpha": 0.6
+     },
+     "sheen": {
+      "image": "split",
+      "colour": "#FFFFFF",
+      "alpha": 0.28
+     },
+     "pattern": {
+      "name": "studs",
+      "colour": "#FFFFFF",
+      "opacity": 0.22,
+      "tile": 37.0
+     },
+     "shine": true
+    }
+   ]
+  },
+  {
+   "type": "frame",
+   "name": "Stats",
+   "transparent": true,
+   "size": [
+    0,
+    270,
+    0,
+    102
+   ],
+   "pos": [
+    0,
+    8,
+    1,
+    -12
+   ],
+   "anchor": [
+    0,
+    1
+   ],
+   "layout": {
+    "type": "list",
+    "dir": "y",
+    "gap": 10,
+    "align": "start"
+   },
+   "children": [
+    {
+     "type": "label",
+     "text": "<unbound>",
+     "size": [
+      0,
+      260,
+      0,
+      22
+     ],
+     "textColour": "statText",
+     "align": "left",
+     "textScale": 0.8,
+     "name": "ZooValue",
+     "samples": [
+      "Zoo Value : 999.9K$/s"
+     ],
+     "textStroke": 3
+    },
+    {
+     "type": "label",
+     "text": "<unbound>",
+     "size": [
+      0,
+      260,
+      0,
+      22
+     ],
+     "textColour": "onDark",
+     "align": "left",
+     "textScale": 0.8,
+     "name": "FriendBoost",
+     "samples": [
+      "Friend Boost : +40%"
+     ],
+     "textStroke": 3
+    },
+    {
+     "type": "frame",
+     "name": "Cash",
+     "transparent": true,
+     "size": [
+      0,
+      230,
+      0,
+      38
+     ],
+     "layout": {
+      "type": "list",
+      "dir": "x",
+      "gap": 8,
+      "align": "start"
+     },
+     "children": [
+      {
+       "type": "frame",
+       "name": "IconSlot",
+       "transparent": true,
+       "size": [
+        0,
+        38,
+        0,
+        38
+       ]
+      },
+      {
+       "type": "label",
+       "text": "<unbound>",
+       "size": [
+        0,
+        184,
+        0,
+        38
+       ],
+       "textColour": "cash",
+       "align": "left",
+       "textScale": 0.9,
+       "textStroke": 4,
+       "name": "CashAmount",
+       "samples": [
+        "999.9K$"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "frame",
+   "name": "TopBar",
+   "transparent": true,
+   "size": [
+    0,
+    413,
+    0,
+    37
+   ],
+   "pos": [
+    0.5,
+    0,
+    0,
+    86
+   ],
+   "anchor": [
+    0.5,
+    0
+   ],
+   "layout": {
+    "type": "list",
+    "dir": "x",
+    "gap": 10,
+    "align": "center"
+   },
+   "children": [
+    {
+     "type": "button",
+     "name": "Buy",
+     "colour": "green",
+     "size": [
+      0,
+      131,
+      0,
+      37
+     ],
+     "children": [],
+     "text": "Buy",
+     "textScale": 0.8,
+     "textStroke": 4,
+     "captionSize": [
+      1,
+      -18,
+      0,
+      30
+     ],
+     "captionPos": [
+      0.5,
+      0,
+      0.5,
+      0
+     ],
+     "captionAnchor": [
+      0.5,
+      0.5
+     ],
+     "depth": 0,
+     "corner": 2,
+     "lip": {
+      "height": 4,
+      "colour": "#4E9C2C"
+     },
+     "rim": {
+      "width": 3,
+      "colour": "#FFFFFF",
+      "alpha": 0.6
+     },
+     "sheen": {
+      "image": "gloss",
+      "colour": "#E7FCD9",
+      "alpha": 0.8
+     },
+     "pattern": {
+      "name": "studs",
+      "colour": "#FFFFFF",
+      "opacity": 0.13,
+      "tile": 24
+     },
+     "shine": true
+    },
+    {
+     "type": "button",
+     "name": "EditZoo",
+     "colour": "hdrBlue",
+     "size": [
+      0,
+      131,
+      0,
+      37
+     ],
+     "children": [],
+     "text": "Edit Zoo",
+     "textScale": 0.8,
+     "textStroke": 4,
+     "captionSize": [
+      1,
+      -18,
+      0,
+      30
+     ],
+     "captionPos": [
+      0.5,
+      0,
+      0.5,
+      0
+     ],
+     "captionAnchor": [
+      0.5,
+      0.5
+     ],
+     "depth": 0,
+     "corner": 2,
+     "lip": {
+      "height": 4,
+      "colour": "#21549B"
+     },
+     "rim": {
+      "width": 3,
+      "colour": "#FFFFFF",
+      "alpha": 0.6
+     },
+     "sheen": {
+      "image": "gloss",
+      "colour": "#DAEFFB",
+      "alpha": 0.8
+     },
+     "pattern": {
+      "name": "studs",
+      "colour": "#FFFFFF",
+      "opacity": 0.13,
+      "tile": 24
+     },
+     "shine": true
+    },
+    {
+     "type": "button",
+     "name": "Sell",
+     "colour": "red",
+     "size": [
+      0,
+      131,
+      0,
+      37
+     ],
+     "children": [],
+     "text": "Sell",
+     "textScale": 0.8,
+     "textStroke": 4,
+     "captionSize": [
+      1,
+      -18,
+      0,
+      30
+     ],
+     "captionPos": [
+      0.5,
+      0,
+      0.5,
+      0
+     ],
+     "captionAnchor": [
+      0.5,
+      0.5
+     ],
+     "depth": 0,
+     "corner": 2,
+     "lip": {
+      "height": 4,
+      "colour": "#7B1411"
+     },
+     "rim": {
+      "width": 3,
+      "colour": "#FFFFFF",
+      "alpha": 0.6
+     },
+     "sheen": {
+      "image": "gloss",
+      "colour": "#F9D7D6",
+      "alpha": 0.8
+     },
+     "pattern": {
+      "name": "studs",
+      "colour": "#FFFFFF",
+      "opacity": 0.13,
+      "tile": 24
+     },
+     "shine": true
+    }
+   ]
+  }
+ ],
+ "device": "pc",
+ "page": "Hud"
+}

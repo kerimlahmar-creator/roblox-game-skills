@@ -1,0 +1,721 @@
+{
+ "guis": [
+  {
+   "name": "MainHUD",
+   "class": "ScreenGui",
+   "enabled": true,
+   "rect": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "children": [
+    {
+     "name": "ShopBtn",
+     "class": "TextButton",
+     "rect": [
+      20,
+      250,
+      90,
+      50
+     ],
+     "button": true,
+     "text": "Shop"
+    },
+    {
+     "name": "PetsBtn",
+     "class": "TextButton",
+     "rect": [
+      20,
+      310,
+      90,
+      50
+     ],
+     "button": true,
+     "text": "Pets"
+    },
+    {
+     "name": "RebirthBtn",
+     "class": "TextButton",
+     "rect": [
+      20,
+      370,
+      90,
+      50
+     ],
+     "button": true,
+     "text": "Rebirth"
+    },
+    {
+     "name": "SettingsBtn",
+     "class": "TextButton",
+     "rect": [
+      1170,
+      250,
+      90,
+      50
+     ],
+     "button": true,
+     "text": "Settings"
+    },
+    {
+     "name": "CodesBtn",
+     "class": "TextButton",
+     "rect": [
+      1170,
+      310,
+      90,
+      50
+     ],
+     "button": true,
+     "text": "Codes"
+    },
+    {
+     "name": "TeleportBtn",
+     "class": "TextButton",
+     "rect": [
+      520,
+      20,
+      110,
+      40
+     ],
+     "button": true,
+     "text": "Worlds"
+    },
+    {
+     "name": "TradeBtn",
+     "class": "TextButton",
+     "rect": [
+      650,
+      20,
+      110,
+      40
+     ],
+     "button": true,
+     "text": "Trade"
+    },
+    {
+     "name": "CoinsLabel",
+     "class": "TextLabel",
+     "rect": [
+      20,
+      640,
+      200,
+      40
+     ],
+     "text": "Coins: 1,250"
+    },
+    {
+     "name": "GemsLabel",
+     "class": "TextLabel",
+     "rect": [
+      20,
+      600,
+      200,
+      30
+     ],
+     "text": "Gems: 40"
+    },
+    {
+     "name": "AutoClickBtn",
+     "class": "TextButton",
+     "rect": [
+      560,
+      640,
+      160,
+      50
+     ],
+     "button": true,
+     "text": "Auto Click: OFF"
+    }
+   ]
+  },
+  {
+   "name": "ShopGui",
+   "class": "ScreenGui",
+   "enabled": false,
+   "rect": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "children": [
+    {
+     "name": "Frame",
+     "class": "Frame",
+     "rect": [
+      290,
+      100,
+      700,
+      520
+     ],
+     "children": [
+      {
+       "name": "Title",
+       "class": "TextLabel",
+       "rect": [
+        300,
+        105,
+        200,
+        30
+       ],
+       "text": "Shop"
+      },
+      {
+       "name": "CloseButton",
+       "class": "TextButton",
+       "rect": [
+        950,
+        105,
+        30,
+        30
+       ],
+       "button": true,
+       "text": "X"
+      },
+      {
+       "name": "List",
+       "class": "ScrollingFrame",
+       "rect": [
+        295,
+        140,
+        690,
+        470
+       ],
+       "layout": "list",
+       "children": [
+        {
+         "name": "ItemTemplate",
+         "class": "Frame",
+         "rect": [
+          300,
+          140,
+          600,
+          60
+         ],
+         "children": [
+          {
+           "name": "Icon",
+           "class": "ImageLabel",
+           "rect": [
+            305,
+            145,
+            50,
+            50
+           ],
+           "image": ""
+          },
+          {
+           "name": "ItemName",
+           "class": "TextLabel",
+           "rect": [
+            360,
+            145,
+            300,
+            24
+           ],
+           "text": "Speed Coil"
+          },
+          {
+           "name": "ItemDesc",
+           "class": "TextLabel",
+           "rect": [
+            360,
+            170,
+            300,
+            20
+           ],
+           "text": "+50% walk speed"
+          },
+          {
+           "name": "BuyButton",
+           "class": "TextButton",
+           "rect": [
+            780,
+            150,
+            100,
+            40
+           ],
+           "button": true,
+           "text": "$250"
+          }
+         ]
+        },
+        {
+         "name": "ItemTemplate",
+         "class": "Frame",
+         "rect": [
+          300,
+          210,
+          600,
+          60
+         ],
+         "children": [
+          {
+           "name": "Icon",
+           "class": "ImageLabel",
+           "rect": [
+            305,
+            215,
+            50,
+            50
+           ],
+           "image": ""
+          },
+          {
+           "name": "ItemName",
+           "class": "TextLabel",
+           "rect": [
+            360,
+            215,
+            300,
+            24
+           ],
+           "text": "Speed Coil"
+          },
+          {
+           "name": "ItemDesc",
+           "class": "TextLabel",
+           "rect": [
+            360,
+            240,
+            300,
+            20
+           ],
+           "text": "+50% walk speed"
+          },
+          {
+           "name": "BuyButton",
+           "class": "TextButton",
+           "rect": [
+            780,
+            220,
+            100,
+            40
+           ],
+           "button": true,
+           "text": "$250"
+          }
+         ]
+        },
+        {
+         "name": "ItemTemplate",
+         "class": "Frame",
+         "rect": [
+          300,
+          280,
+          600,
+          60
+         ],
+         "children": [
+          {
+           "name": "Icon",
+           "class": "ImageLabel",
+           "rect": [
+            305,
+            285,
+            50,
+            50
+           ],
+           "image": ""
+          },
+          {
+           "name": "ItemName",
+           "class": "TextLabel",
+           "rect": [
+            360,
+            285,
+            300,
+            24
+           ],
+           "text": "Speed Coil"
+          },
+          {
+           "name": "ItemDesc",
+           "class": "TextLabel",
+           "rect": [
+            360,
+            310,
+            300,
+            20
+           ],
+           "text": "+50% walk speed"
+          },
+          {
+           "name": "BuyButton",
+           "class": "TextButton",
+           "rect": [
+            780,
+            290,
+            100,
+            40
+           ],
+           "button": true,
+           "text": "$250"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "PetsGui",
+   "class": "ScreenGui",
+   "enabled": false,
+   "rect": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "children": [
+    {
+     "name": "Main",
+     "class": "Frame",
+     "rect": [
+      290,
+      100,
+      700,
+      520
+     ],
+     "children": [
+      {
+       "name": "Title",
+       "class": "TextLabel",
+       "rect": [
+        300,
+        105,
+        200,
+        30
+       ],
+       "text": "Your Pets"
+      },
+      {
+       "name": "Close",
+       "class": "TextButton",
+       "rect": [
+        950,
+        105,
+        30,
+        30
+       ],
+       "button": true,
+       "text": "X"
+      },
+      {
+       "name": "Grid",
+       "class": "ScrollingFrame",
+       "rect": [
+        295,
+        140,
+        690,
+        470
+       ],
+       "layout": "grid",
+       "children": [
+        {
+         "name": "PetCard",
+         "class": "ImageButton",
+         "rect": [
+          300,
+          140,
+          80,
+          80
+         ],
+         "button": true,
+         "children": [
+          {
+           "name": "PetImage",
+           "class": "ViewportFrame",
+           "rect": [
+            305,
+            145,
+            70,
+            50
+           ]
+          },
+          {
+           "name": "PetName",
+           "class": "TextLabel",
+           "rect": [
+            300,
+            195,
+            80,
+            20
+           ],
+           "text": "Dog"
+          },
+          {
+           "name": "PetBoost",
+           "class": "TextLabel",
+           "rect": [
+            300,
+            140,
+            80,
+            16
+           ],
+           "text": "x1.5"
+          }
+         ]
+        },
+        {
+         "name": "PetCard",
+         "class": "ImageButton",
+         "rect": [
+          390,
+          140,
+          80,
+          80
+         ],
+         "button": true,
+         "children": [
+          {
+           "name": "PetImage",
+           "class": "ViewportFrame",
+           "rect": [
+            395,
+            145,
+            70,
+            50
+           ]
+          },
+          {
+           "name": "PetName",
+           "class": "TextLabel",
+           "rect": [
+            390,
+            195,
+            80,
+            20
+           ],
+           "text": "Dog"
+          },
+          {
+           "name": "PetBoost",
+           "class": "TextLabel",
+           "rect": [
+            390,
+            140,
+            80,
+            16
+           ],
+           "text": "x1.5"
+          }
+         ]
+        },
+        {
+         "name": "PetCard",
+         "class": "ImageButton",
+         "rect": [
+          480,
+          140,
+          80,
+          80
+         ],
+         "button": true,
+         "children": [
+          {
+           "name": "PetImage",
+           "class": "ViewportFrame",
+           "rect": [
+            485,
+            145,
+            70,
+            50
+           ]
+          },
+          {
+           "name": "PetName",
+           "class": "TextLabel",
+           "rect": [
+            480,
+            195,
+            80,
+            20
+           ],
+           "text": "Dog"
+          },
+          {
+           "name": "PetBoost",
+           "class": "TextLabel",
+           "rect": [
+            480,
+            140,
+            80,
+            16
+           ],
+           "text": "x1.5"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SettingsGui",
+   "class": "ScreenGui",
+   "enabled": false,
+   "rect": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "children": [
+    {
+     "name": "Main",
+     "class": "Frame",
+     "rect": [
+      390,
+      200,
+      500,
+      300
+     ],
+     "children": [
+      {
+       "name": "Title",
+       "class": "TextLabel",
+       "rect": [
+        400,
+        205,
+        200,
+        30
+       ],
+       "text": "Settings"
+      },
+      {
+       "name": "Close",
+       "class": "TextButton",
+       "rect": [
+        850,
+        205,
+        30,
+        30
+       ],
+       "button": true,
+       "text": "X"
+      },
+      {
+       "name": "Options",
+       "class": "Frame",
+       "rect": [
+        395,
+        240,
+        490,
+        250
+       ],
+       "layout": "list",
+       "children": [
+        {
+         "name": "Setting",
+         "class": "Frame",
+         "rect": [
+          395,
+          240,
+          490,
+          50
+         ],
+         "children": [
+          {
+           "name": "SettingName",
+           "class": "TextLabel",
+           "rect": [
+            400,
+            245,
+            200,
+            40
+           ],
+           "text": "Music"
+          },
+          {
+           "name": "Toggle",
+           "class": "TextButton",
+           "rect": [
+            780,
+            245,
+            90,
+            40
+           ],
+           "button": true,
+           "text": "ON"
+          }
+         ]
+        },
+        {
+         "name": "Setting",
+         "class": "Frame",
+         "rect": [
+          395,
+          300,
+          490,
+          50
+         ],
+         "children": [
+          {
+           "name": "SettingName",
+           "class": "TextLabel",
+           "rect": [
+            400,
+            305,
+            200,
+            40
+           ],
+           "text": "Sounds"
+          },
+          {
+           "name": "Toggle",
+           "class": "TextButton",
+           "rect": [
+            780,
+            305,
+            90,
+            40
+           ],
+           "button": true,
+           "text": "ON"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "names": {
+  "ShopGui": 1,
+  "PetsGui": 1,
+  "SettingsGui": 1,
+  "CoinsLabel": 2,
+  "GemsLabel": 1,
+  "ItemTemplate": 2,
+  "ItemName": 2,
+  "ItemDesc": 1,
+  "BuyButton": 2,
+  "PetCard": 1,
+  "PetName": 1,
+  "PetBoost": 1,
+  "PetImage": 1,
+  "Setting": 1,
+  "SettingName": 1,
+  "Toggle": 2,
+  "List": 1,
+  "Grid": 1,
+  "Options": 1,
+  "AutoClickBtn": 1
+ },
+ "scripts": [
+  "StarterPlayer.StarterPlayerScripts.ShopClient",
+  "StarterPlayer.StarterPlayerScripts.PetsClient",
+  "StarterPlayer.StarterPlayerScripts.HUD"
+ ]
+}

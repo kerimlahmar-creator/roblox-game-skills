@@ -1,0 +1,63 @@
+{
+ "_comment": "A made-up pet-mining simulator, restyled. Every name is the instance name the GAME's scripts look up, so they keep working. Icons are keys in the style's icons/ folder (icon_match.py install copies them from the library).",
+ "game": "Pet Miner (example)",
+ "style": "raise-animals",
+ "hud": {
+  "name": "Hud",
+  "wallet": {
+   "stats": [{"name": "DepthLabel", "samples": ["Depth 9999m"]}],
+   "currency": [
+    {"name": "GemsLabel", "icon": "gems", "colour": "rare", "samples": ["999.9K gems"], "row": "GemsRow"},
+    {"name": "CoinsLabel", "icon": "coins", "samples": ["999.9T coins"], "row": "CoinsRow"}
+   ]
+  },
+  "tabs": [
+   {"name": "ShopButton", "text": "Shop", "colour": "hdrBlue", "opens": "Shop"},
+   {"name": "MineButton", "text": "Mine", "colour": "cardOrange"},
+   {"name": "TradeButton", "text": "Trade", "colour": "green"}
+  ],
+  "timers": [{"name": "EventLabel", "samples": ["DOUBLE COINS for 4:59", "Next event in 59:59"], "gradient": "goldText"}],
+  "left_tiles": [
+   {"name": "PetsButton", "text": "Pets", "icon": "pets", "colour": "hdrPurple", "opens": "Pets"},
+   {"name": "RebirthButton", "text": "Rebirth", "icon": "rebirth", "colour": "hdrGreen", "opens": "Rebirth"},
+   {"name": "CodesButton", "text": "Codes", "icon": "codes", "colour": "cardCrimson", "opens": "Codes"},
+   {"name": "SettingsButton", "text": "Settings", "icon": "settings", "colour": "grey", "opens": "Settings"}
+  ],
+  "right_tiles": [
+   {"name": "SpinButton", "text": "Spin", "icon": "spin", "colour": "gold", "opens": "Spin", "badge": "SpinBadge"},
+   {"name": "GiftButton", "text": "Gifts", "icon": "gift", "colour": "hdrPurple", "badge": true}
+  ],
+  "actions": [{"name": "AutoMineButton", "samples": ["Auto Mine: ON", "Auto Mine: OFF"], "colour": "hdrBlue", "w": 240}]
+ },
+ "pages": [
+  {"name": "Shop", "title": "Shop", "accent": "hdrBlue", "kind": "list",
+   "note": {"name": "ShopNote", "samples": ["Restock in 4:59"]},
+   "row": {"slot": {"name": "Well"}, "examples": ["boost", "luck", "vip"], "colour": "cardBlue",
+           "title_samples": ["x2 Coins Gamepass"], "sub_samples": ["Doubles every coin you mine"],
+           "buttons": [{"name": "Buy", "samples": ["R$ 499", "Owned"], "colour": "gold", "w": 120}]}},
+  {"name": "Pets", "title": "Pets", "accent": "hdrPurple", "kind": "grid",
+   "grid": {"nav": [{"name": "AllTab", "text": "All"}, {"name": "EquippedTab", "text": "Equipped"}],
+            "nav_notes": [{"name": "PetCount", "samples": ["99/100 pets"]}], "search": true,
+            "odds_samples": ["x99.9 coins", "Equipped"], "name_samples": ["Golden Dragon"], "examples": ["pets"]},
+   "empty": {"icon": "egg", "text": "No pets yet. Hatch an egg!", "sub": "Eggs are sold at the Shop.",
+             "button": {"name": "GoShop", "text": "Open Shop"}}},
+  {"name": "Rebirth", "title": "Rebirth", "accent": "hdrGreen", "kind": "list", "fit": true,
+   "row": {"slot": {"name": "Well"}, "examples": ["rebirth"], "colour": "cardOrange",
+           "title_samples": ["Rebirth 99"], "sub_samples": ["Reward: x2.5 coins forever"],
+           "progress": {"w": 150, "name": "Track", "text": "Progress"},
+           "buttons": [{"name": "RebirthNow", "samples": ["Rebirth!", "Need 1M"], "colour": "green", "w": 130}]}},
+  {"name": "Codes", "title": "Codes", "accent": "hdrPink", "kind": "list", "fit": true,
+   "row": {"slot": {"name": "Well", "icon": "codes"}, "examples": ["codes"], "colour": "cardCrimson",
+           "title": "Enter a code", "input": {"name": "CodeBox", "hint": "Type a code..."},
+           "buttons": [{"name": "Redeem", "text": "Redeem", "colour": "green", "w": 130}]}},
+  {"name": "Settings", "title": "Settings", "accent": "hdrBlue", "kind": "list", "fit": true,
+   "row": {"slot": {"name": "Well"}, "examples": ["music", "sound", "settings"], "colour": "cardBlue",
+           "title_samples": ["Music"], "sub_samples": ["Background music"],
+           "buttons": [{"name": "Toggle", "samples": ["ON", "OFF"], "colour": "green", "w": 100}]}},
+  {"name": "Spin", "title": "Daily Spin", "accent": "hdrOrange", "kind": "list",
+   "note": {"name": "SpinNote", "samples": ["Free spin in 23h 59m"]},
+   "row": {"slot": {"name": "Well"}, "examples": ["coins", "gems", "pets"], "colour": "purple",
+           "sections": ["Prizes"], "title_samples": ["10K coins"], "sub_samples": ["1 in 4 chance"],
+           "buttons": []}}
+ ]
+}

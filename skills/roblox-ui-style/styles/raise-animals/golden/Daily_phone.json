@@ -1,0 +1,1486 @@
+{
+ "name": "Daily_phone",
+ "theme": "skills/roblox-ui-style/styles/raise-animals/theme.json",
+ "resolution": [
+  1280,
+  720
+ ],
+ "kind": "page",
+ "children": [
+  {
+   "type": "panel",
+   "name": "Window",
+   "colour": "panel",
+   "alpha": 0.22,
+   "modal": true,
+   "shadow": false,
+   "corner": 2,
+   "size": [
+    0,
+    1088,
+    0,
+    690
+   ],
+   "pos": [
+    0.5,
+    0,
+    0.5,
+    16
+   ],
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "children": [
+    {
+     "type": "frame",
+     "name": "HeaderGroup",
+     "transparent": true,
+     "canvas": true,
+     "openFade": true,
+     "size": [
+      1,
+      26,
+      0,
+      127
+     ],
+     "pos": [
+      0.5,
+      0,
+      0,
+      -10
+     ],
+     "anchor": [
+      0.5,
+      0
+     ],
+     "z": 2,
+     "overhang": true,
+     "children": [
+      {
+       "type": "panel",
+       "name": "Header",
+       "colour": "hdrOrange",
+       "size": [
+        1,
+        0,
+        0,
+        114
+       ],
+       "corner": 2,
+       "children": [
+        {
+         "type": "label",
+         "text": "Daily Rewards",
+         "size": [
+          0,
+          480,
+          0,
+          54
+         ],
+         "textColour": "onDark",
+         "align": "left",
+         "textScale": 0.8,
+         "name": "Title",
+         "pos": [
+          0,
+          29,
+          0.5,
+          0
+         ],
+         "anchor": [
+          0,
+          0.5
+         ],
+         "textStroke": 3
+        },
+        {
+         "type": "button",
+         "name": "Close",
+         "colour": "red",
+         "size": [
+          0,
+          88,
+          0,
+          88
+         ],
+         "children": [
+          {
+           "type": "label",
+           "text": "X",
+           "size": [
+            1,
+            -16,
+            0,
+            48
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.85,
+           "textStroke": 3,
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ]
+          }
+         ],
+         "pos": [
+          1,
+          -13,
+          0.5,
+          0
+         ],
+         "anchor": [
+          1,
+          0.5
+         ],
+         "corner": 2,
+         "closes": true
+        }
+       ],
+       "depth": 0,
+       "lip": {
+        "height": 6,
+        "colour": "#9D571D"
+       },
+       "rim": {
+        "width": 3,
+        "colour": "#FFFFFF",
+        "alpha": 0.6
+       },
+       "sheen": {
+        "image": "gloss",
+        "colour": "#FFF1DB",
+        "alpha": 0.8
+       },
+       "pattern": {
+        "name": "studs",
+        "colour": "#FFFFFF",
+        "opacity": 0.13,
+        "tile": 24
+       }
+      }
+     ]
+    },
+    {
+     "type": "frame",
+     "name": "Body",
+     "transparent": true,
+     "size": [
+      1,
+      -44,
+      1,
+      -148
+     ],
+     "pos": [
+      0.5,
+      0,
+      0,
+      126
+     ],
+     "anchor": [
+      0.5,
+      0
+     ],
+     "children": [
+      {
+       "type": "frame",
+       "name": "Row0",
+       "transparent": true,
+       "size": [
+        1,
+        0,
+        0,
+        255
+       ],
+       "layout": {
+        "type": "list",
+        "dir": "x",
+        "gap": 16,
+        "align": "center"
+       },
+       "children": [
+        {
+         "type": "frame",
+         "name": "Day1",
+         "transparent": true,
+         "size": [
+          0,
+          158,
+          0,
+          255
+         ],
+         "children": [
+          {
+           "type": "label",
+           "text": "DAY 1",
+           "size": [
+            1,
+            0,
+            0,
+            36
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "name": "Day",
+           "textStroke": 3
+          },
+          {
+           "type": "button",
+           "name": "Card",
+           "colour": "grey",
+           "shine": true,
+           "size": [
+            1,
+            0,
+            0,
+            211
+           ],
+           "pos": [
+            0,
+            0,
+            0,
+            44
+           ],
+           "children": [
+            {
+             "type": "frame",
+             "name": "IconSlot",
+             "transparent": true,
+             "size": [
+              0,
+              51,
+              0,
+              51
+             ],
+             "pos": [
+              0.5,
+              0,
+              0,
+              10
+             ],
+             "anchor": [
+              0.5,
+              0
+             ]
+            },
+            {
+             "type": "label",
+             "text": "5K$",
+             "size": [
+              1,
+              -10,
+              0,
+              36
+             ],
+             "textColour": "onDark",
+             "align": "center",
+             "textScale": 0.8,
+             "pos": [
+              0.5,
+              0,
+              0,
+              69
+             ],
+             "anchor": [
+              0.5,
+              0
+             ],
+             "textStroke": 3
+            },
+            {
+             "type": "button",
+             "name": "Status",
+             "colour": "green",
+             "size": [
+              0,
+              136,
+              0,
+              88
+             ],
+             "children": [],
+             "text": "Claimed",
+             "textScale": 0.62,
+             "textStroke": 4,
+             "captionSize": [
+              1,
+              -29,
+              0,
+              48
+             ],
+             "captionPos": [
+              0.5,
+              0,
+              0.5,
+              0
+             ],
+             "captionAnchor": [
+              0.5,
+              0.5
+             ],
+             "depth": 0,
+             "corner": 2,
+             "lip": {
+              "height": 6,
+              "colour": "#4E9C2C"
+             },
+             "rim": {
+              "width": 3,
+              "colour": "#FFFFFF",
+              "alpha": 0.6
+             },
+             "sheen": {
+              "image": "gloss",
+              "colour": "#E7FCD9",
+              "alpha": 0.8
+             },
+             "pattern": {
+              "name": "studs",
+              "colour": "#FFFFFF",
+              "opacity": 0.13,
+              "tile": 24
+             },
+             "pos": [
+              0.5,
+              0,
+              1,
+              -10
+             ],
+             "anchor": [
+              0.5,
+              1
+             ]
+            }
+           ],
+           "depth": 0,
+           "corner": 2,
+           "lip": {
+            "height": 6,
+            "colour": "#585858"
+           },
+           "rim": {
+            "width": 3,
+            "colour": "#FFFFFF",
+            "alpha": 0.6
+           },
+           "pattern": {
+            "name": "studs",
+            "colour": "#FFFFFF",
+            "opacity": 0.13,
+            "tile": 24
+           }
+          }
+         ]
+        },
+        {
+         "type": "frame",
+         "name": "Day2",
+         "transparent": true,
+         "size": [
+          0,
+          158,
+          0,
+          255
+         ],
+         "children": [
+          {
+           "type": "label",
+           "text": "DAY 2",
+           "size": [
+            1,
+            0,
+            0,
+            36
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "name": "Day",
+           "textStroke": 3
+          },
+          {
+           "type": "panel",
+           "name": "Rim",
+           "colour": "rim",
+           "shadow": false,
+           "size": [
+            1,
+            16,
+            0,
+            227
+           ],
+           "pos": [
+            0.5,
+            0,
+            0,
+            36
+           ],
+           "anchor": [
+            0.5,
+            0
+           ],
+           "overhang": true,
+           "corner": 3
+          },
+          {
+           "type": "button",
+           "name": "Card",
+           "colour": "common",
+           "shine": true,
+           "size": [
+            1,
+            0,
+            0,
+            211
+           ],
+           "pos": [
+            0,
+            0,
+            0,
+            44
+           ],
+           "children": [
+            {
+             "type": "frame",
+             "name": "IconSlot",
+             "transparent": true,
+             "size": [
+              0,
+              51,
+              0,
+              51
+             ],
+             "pos": [
+              0.5,
+              0,
+              0,
+              10
+             ],
+             "anchor": [
+              0.5,
+              0
+             ]
+            },
+            {
+             "type": "label",
+             "text": "Spin x2",
+             "size": [
+              1,
+              -10,
+              0,
+              36
+             ],
+             "textColour": "onDark",
+             "align": "center",
+             "textScale": 0.8,
+             "pos": [
+              0.5,
+              0,
+              0,
+              69
+             ],
+             "anchor": [
+              0.5,
+              0
+             ],
+             "textStroke": 3
+            },
+            {
+             "type": "button",
+             "name": "Status",
+             "colour": "green",
+             "size": [
+              0,
+              136,
+              0,
+              88
+             ],
+             "children": [],
+             "text": "Claim!",
+             "textScale": 0.62,
+             "textStroke": 4,
+             "captionSize": [
+              1,
+              -29,
+              0,
+              48
+             ],
+             "captionPos": [
+              0.5,
+              0,
+              0.5,
+              0
+             ],
+             "captionAnchor": [
+              0.5,
+              0.5
+             ],
+             "depth": 0,
+             "corner": 2,
+             "lip": {
+              "height": 6,
+              "colour": "#4E9C2C"
+             },
+             "rim": {
+              "width": 3,
+              "colour": "#FFFFFF",
+              "alpha": 0.6
+             },
+             "sheen": {
+              "image": "gloss",
+              "colour": "#E7FCD9",
+              "alpha": 0.8
+             },
+             "pattern": {
+              "name": "studs",
+              "colour": "#FFFFFF",
+              "opacity": 0.13,
+              "tile": 24
+             },
+             "pos": [
+              0.5,
+              0,
+              1,
+              -10
+             ],
+             "anchor": [
+              0.5,
+              1
+             ]
+            }
+           ],
+           "depth": 0,
+           "corner": 2,
+           "lip": {
+            "height": 6,
+            "colour": "#4B8627"
+           },
+           "rim": {
+            "width": 3,
+            "colour": "#FFFFFF",
+            "alpha": 0.6
+           },
+           "pattern": {
+            "name": "studs",
+            "colour": "#FFFFFF",
+            "opacity": 0.13,
+            "tile": 24
+           },
+           "z": 1
+          }
+         ]
+        },
+        {
+         "type": "frame",
+         "name": "Day3",
+         "transparent": true,
+         "size": [
+          0,
+          158,
+          0,
+          255
+         ],
+         "children": [
+          {
+           "type": "label",
+           "text": "DAY 3",
+           "size": [
+            1,
+            0,
+            0,
+            36
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "name": "Day",
+           "textStroke": 3
+          },
+          {
+           "type": "button",
+           "name": "Card",
+           "colour": "epic",
+           "shine": true,
+           "size": [
+            1,
+            0,
+            0,
+            211
+           ],
+           "pos": [
+            0,
+            0,
+            0,
+            44
+           ],
+           "children": [
+            {
+             "type": "frame",
+             "name": "IconSlot",
+             "transparent": true,
+             "size": [
+              0,
+              51,
+              0,
+              51
+             ],
+             "pos": [
+              0.5,
+              0,
+              0,
+              10
+             ],
+             "anchor": [
+              0.5,
+              0
+             ]
+            },
+            {
+             "type": "label",
+             "text": "Milk x5",
+             "size": [
+              1,
+              -10,
+              0,
+              36
+             ],
+             "textColour": "onDark",
+             "align": "center",
+             "textScale": 0.8,
+             "pos": [
+              0.5,
+              0,
+              0,
+              69
+             ],
+             "anchor": [
+              0.5,
+              0
+             ],
+             "textStroke": 3
+            },
+            {
+             "type": "button",
+             "name": "Status",
+             "colour": "grey",
+             "size": [
+              0,
+              136,
+              0,
+              88
+             ],
+             "children": [],
+             "text": "Locked",
+             "textScale": 0.62,
+             "textStroke": 4,
+             "captionSize": [
+              1,
+              -29,
+              0,
+              48
+             ],
+             "captionPos": [
+              0.5,
+              0,
+              0.5,
+              0
+             ],
+             "captionAnchor": [
+              0.5,
+              0.5
+             ],
+             "depth": 0,
+             "corner": 2,
+             "lip": {
+              "height": 6,
+              "colour": "#585858"
+             },
+             "rim": {
+              "width": 3,
+              "colour": "#FFFFFF",
+              "alpha": 0.6
+             },
+             "pattern": {
+              "name": "studs",
+              "colour": "#FFFFFF",
+              "opacity": 0.13,
+              "tile": 24
+             },
+             "pos": [
+              0.5,
+              0,
+              1,
+              -10
+             ],
+             "anchor": [
+              0.5,
+              1
+             ]
+            }
+           ],
+           "depth": 0,
+           "corner": 2,
+           "lip": {
+            "height": 6,
+            "colour": "#6B167D"
+           },
+           "rim": {
+            "width": 3,
+            "colour": "#FFFFFF",
+            "alpha": 0.6
+           },
+           "pattern": {
+            "name": "studs",
+            "colour": "#FFFFFF",
+            "opacity": 0.13,
+            "tile": 24
+           }
+          }
+         ]
+        },
+        {
+         "type": "frame",
+         "name": "Day4",
+         "transparent": true,
+         "size": [
+          0,
+          158,
+          0,
+          255
+         ],
+         "children": [
+          {
+           "type": "label",
+           "text": "DAY 4",
+           "size": [
+            1,
+            0,
+            0,
+            36
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "name": "Day",
+           "textStroke": 3
+          },
+          {
+           "type": "button",
+           "name": "Card",
+           "colour": "epic",
+           "shine": true,
+           "size": [
+            1,
+            0,
+            0,
+            211
+           ],
+           "pos": [
+            0,
+            0,
+            0,
+            44
+           ],
+           "children": [
+            {
+             "type": "frame",
+             "name": "IconSlot",
+             "transparent": true,
+             "size": [
+              0,
+              51,
+              0,
+              51
+             ],
+             "pos": [
+              0.5,
+              0,
+              0,
+              10
+             ],
+             "anchor": [
+              0.5,
+              0
+             ]
+            },
+            {
+             "type": "label",
+             "text": "15K$",
+             "size": [
+              1,
+              -10,
+              0,
+              36
+             ],
+             "textColour": "onDark",
+             "align": "center",
+             "textScale": 0.8,
+             "pos": [
+              0.5,
+              0,
+              0,
+              69
+             ],
+             "anchor": [
+              0.5,
+              0
+             ],
+             "textStroke": 3
+            },
+            {
+             "type": "button",
+             "name": "Status",
+             "colour": "grey",
+             "size": [
+              0,
+              136,
+              0,
+              88
+             ],
+             "children": [],
+             "text": "Locked",
+             "textScale": 0.62,
+             "textStroke": 4,
+             "captionSize": [
+              1,
+              -29,
+              0,
+              48
+             ],
+             "captionPos": [
+              0.5,
+              0,
+              0.5,
+              0
+             ],
+             "captionAnchor": [
+              0.5,
+              0.5
+             ],
+             "depth": 0,
+             "corner": 2,
+             "lip": {
+              "height": 6,
+              "colour": "#585858"
+             },
+             "rim": {
+              "width": 3,
+              "colour": "#FFFFFF",
+              "alpha": 0.6
+             },
+             "pattern": {
+              "name": "studs",
+              "colour": "#FFFFFF",
+              "opacity": 0.13,
+              "tile": 24
+             },
+             "pos": [
+              0.5,
+              0,
+              1,
+              -10
+             ],
+             "anchor": [
+              0.5,
+              1
+             ]
+            }
+           ],
+           "depth": 0,
+           "corner": 2,
+           "lip": {
+            "height": 6,
+            "colour": "#6B167D"
+           },
+           "rim": {
+            "width": 3,
+            "colour": "#FFFFFF",
+            "alpha": 0.6
+           },
+           "pattern": {
+            "name": "studs",
+            "colour": "#FFFFFF",
+            "opacity": 0.13,
+            "tile": 24
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "frame",
+       "name": "Row1",
+       "transparent": true,
+       "size": [
+        1,
+        0,
+        0,
+        268
+       ],
+       "layout": {
+        "type": "list",
+        "dir": "x",
+        "gap": 16,
+        "align": "center"
+       },
+       "children": [
+        {
+         "type": "frame",
+         "name": "Day5",
+         "transparent": true,
+         "size": [
+          0,
+          158,
+          0,
+          255
+         ],
+         "children": [
+          {
+           "type": "label",
+           "text": "DAY 5",
+           "size": [
+            1,
+            0,
+            0,
+            36
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "name": "Day",
+           "textStroke": 3
+          },
+          {
+           "type": "button",
+           "name": "Card",
+           "colour": "epic",
+           "shine": true,
+           "size": [
+            1,
+            0,
+            0,
+            211
+           ],
+           "pos": [
+            0,
+            0,
+            0,
+            44
+           ],
+           "children": [
+            {
+             "type": "frame",
+             "name": "IconSlot",
+             "transparent": true,
+             "size": [
+              0,
+              51,
+              0,
+              51
+             ],
+             "pos": [
+              0.5,
+              0,
+              0,
+              10
+             ],
+             "anchor": [
+              0.5,
+              0
+             ]
+            },
+            {
+             "type": "label",
+             "text": "Lucky x1",
+             "size": [
+              1,
+              -10,
+              0,
+              36
+             ],
+             "textColour": "onDark",
+             "align": "center",
+             "textScale": 0.8,
+             "pos": [
+              0.5,
+              0,
+              0,
+              69
+             ],
+             "anchor": [
+              0.5,
+              0
+             ],
+             "textStroke": 3
+            },
+            {
+             "type": "button",
+             "name": "Status",
+             "colour": "grey",
+             "size": [
+              0,
+              136,
+              0,
+              88
+             ],
+             "children": [],
+             "text": "Locked",
+             "textScale": 0.62,
+             "textStroke": 4,
+             "captionSize": [
+              1,
+              -29,
+              0,
+              48
+             ],
+             "captionPos": [
+              0.5,
+              0,
+              0.5,
+              0
+             ],
+             "captionAnchor": [
+              0.5,
+              0.5
+             ],
+             "depth": 0,
+             "corner": 2,
+             "lip": {
+              "height": 6,
+              "colour": "#585858"
+             },
+             "rim": {
+              "width": 3,
+              "colour": "#FFFFFF",
+              "alpha": 0.6
+             },
+             "pattern": {
+              "name": "studs",
+              "colour": "#FFFFFF",
+              "opacity": 0.13,
+              "tile": 24
+             },
+             "pos": [
+              0.5,
+              0,
+              1,
+              -10
+             ],
+             "anchor": [
+              0.5,
+              1
+             ]
+            }
+           ],
+           "depth": 0,
+           "corner": 2,
+           "lip": {
+            "height": 6,
+            "colour": "#6B167D"
+           },
+           "rim": {
+            "width": 3,
+            "colour": "#FFFFFF",
+            "alpha": 0.6
+           },
+           "pattern": {
+            "name": "studs",
+            "colour": "#FFFFFF",
+            "opacity": 0.13,
+            "tile": 24
+           }
+          }
+         ]
+        },
+        {
+         "type": "frame",
+         "name": "Day6",
+         "transparent": true,
+         "size": [
+          0,
+          208,
+          0,
+          268
+         ],
+         "children": [
+          {
+           "type": "label",
+           "text": "DAY 6",
+           "size": [
+            1,
+            0,
+            0,
+            36
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "name": "Day",
+           "textGradient": "goldText",
+           "textStroke": 3
+          },
+          {
+           "type": "button",
+           "name": "Card",
+           "colour": "epic",
+           "shine": true,
+           "size": [
+            1,
+            0,
+            0,
+            224
+           ],
+           "pos": [
+            0,
+            0,
+            0,
+            44
+           ],
+           "children": [
+            {
+             "type": "frame",
+             "name": "IconSlot",
+             "transparent": true,
+             "size": [
+              0,
+              51,
+              0,
+              51
+             ],
+             "pos": [
+              0.5,
+              0,
+              0,
+              10
+             ],
+             "anchor": [
+              0.5,
+              0
+             ]
+            },
+            {
+             "type": "label",
+             "text": "25K$",
+             "size": [
+              1,
+              -10,
+              0,
+              36
+             ],
+             "textColour": "onDark",
+             "align": "center",
+             "textScale": 0.8,
+             "pos": [
+              0.5,
+              0,
+              0,
+              69
+             ],
+             "anchor": [
+              0.5,
+              0
+             ],
+             "textStroke": 3
+            },
+            {
+             "type": "button",
+             "name": "Status",
+             "colour": "grey",
+             "size": [
+              0,
+              186,
+              0,
+              88
+             ],
+             "children": [],
+             "text": "Locked",
+             "textScale": 0.62,
+             "textStroke": 4,
+             "captionSize": [
+              1,
+              -29,
+              0,
+              48
+             ],
+             "captionPos": [
+              0.5,
+              0,
+              0.5,
+              0
+             ],
+             "captionAnchor": [
+              0.5,
+              0.5
+             ],
+             "depth": 0,
+             "corner": 2,
+             "lip": {
+              "height": 6,
+              "colour": "#585858"
+             },
+             "rim": {
+              "width": 3,
+              "colour": "#FFFFFF",
+              "alpha": 0.6
+             },
+             "pattern": {
+              "name": "studs",
+              "colour": "#FFFFFF",
+              "opacity": 0.13,
+              "tile": 24
+             },
+             "pos": [
+              0.5,
+              0,
+              1,
+              -10
+             ],
+             "anchor": [
+              0.5,
+              1
+             ]
+            }
+           ],
+           "depth": 0,
+           "corner": 2,
+           "lip": {
+            "height": 6,
+            "colour": "#6B167D"
+           },
+           "rim": {
+            "width": 3,
+            "colour": "#FFFFFF",
+            "alpha": 0.6
+           },
+           "pattern": {
+            "name": "studs",
+            "colour": "#FFFFFF",
+            "opacity": 0.13,
+            "tile": 24
+           }
+          }
+         ]
+        },
+        {
+         "type": "frame",
+         "name": "Day7",
+         "transparent": true,
+         "size": [
+          0,
+          208,
+          0,
+          268
+         ],
+         "children": [
+          {
+           "type": "label",
+           "text": "DAY 7",
+           "size": [
+            1,
+            0,
+            0,
+            36
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "name": "Day",
+           "textGradient": "prismText",
+           "textStroke": 3
+          },
+          {
+           "type": "panel",
+           "name": "Rim",
+           "colour": "rim",
+           "shadow": false,
+           "size": [
+            1,
+            16,
+            0,
+            240
+           ],
+           "pos": [
+            0.5,
+            0,
+            0,
+            36
+           ],
+           "anchor": [
+            0.5,
+            0
+           ],
+           "overhang": true,
+           "corner": 3
+          },
+          {
+           "type": "button",
+           "name": "Card",
+           "colour": "rainbow",
+           "shine": true,
+           "size": [
+            1,
+            0,
+            0,
+            224
+           ],
+           "pos": [
+            0,
+            0,
+            0,
+            44
+           ],
+           "children": [
+            {
+             "type": "frame",
+             "name": "IconSlot",
+             "transparent": true,
+             "size": [
+              0,
+              51,
+              0,
+              51
+             ],
+             "pos": [
+              0.5,
+              0,
+              0,
+              10
+             ],
+             "anchor": [
+              0.5,
+              0
+             ]
+            },
+            {
+             "type": "label",
+             "text": "Capybara",
+             "size": [
+              1,
+              -10,
+              0,
+              36
+             ],
+             "textColour": "onDark",
+             "align": "center",
+             "textScale": 0.8,
+             "pos": [
+              0.5,
+              0,
+              0,
+              69
+             ],
+             "anchor": [
+              0.5,
+              0
+             ],
+             "textStroke": 3
+            },
+            {
+             "type": "button",
+             "name": "Status",
+             "colour": "grey",
+             "size": [
+              0,
+              186,
+              0,
+              88
+             ],
+             "children": [],
+             "text": "Special",
+             "textScale": 0.62,
+             "textStroke": 4,
+             "captionSize": [
+              1,
+              -29,
+              0,
+              48
+             ],
+             "captionPos": [
+              0.5,
+              0,
+              0.5,
+              0
+             ],
+             "captionAnchor": [
+              0.5,
+              0.5
+             ],
+             "depth": 0,
+             "corner": 2,
+             "lip": {
+              "height": 6,
+              "colour": "#585858"
+             },
+             "rim": {
+              "width": 3,
+              "colour": "#FFFFFF",
+              "alpha": 0.6
+             },
+             "pattern": {
+              "name": "studs",
+              "colour": "#FFFFFF",
+              "opacity": 0.13,
+              "tile": 24
+             },
+             "pos": [
+              0.5,
+              0,
+              1,
+              -10
+             ],
+             "anchor": [
+              0.5,
+              1
+             ]
+            }
+           ],
+           "depth": 0,
+           "corner": 2,
+           "lip": {
+            "height": 6,
+            "colour": "#8B1E85"
+           },
+           "rim": {
+            "width": 3,
+            "colour": "#FFFFFF",
+            "alpha": 0.6
+           },
+           "sheen": {
+            "image": "gloss",
+            "colour": "#E9E0F9",
+            "alpha": 0.8
+           },
+           "pattern": {
+            "name": "studs",
+            "colour": "#FFFFFF",
+            "opacity": 0.13,
+            "tile": 24
+           },
+           "z": 1
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "layout": {
+      "type": "list",
+      "dir": "y",
+      "gap": 16,
+      "align": "start"
+     }
+    }
+   ]
+  }
+ ],
+ "device": "phone",
+ "page": "Daily"
+}

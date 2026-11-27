@@ -1,0 +1,632 @@
+{
+ "name": "GoldenShop",
+ "theme": "skills/roblox-ui/scripts/theme.json",
+ "resolution": [
+  1280,
+  720
+ ],
+ "kind": "page",
+ "children": [
+  {
+   "type": "panel",
+   "name": "Window",
+   "colour": "panel",
+   "modal": true,
+   "size": [
+    0,
+    860,
+    0,
+    560
+   ],
+   "pos": [
+    0.5,
+    0,
+    0.5,
+    0
+   ],
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "corner": 0.06,
+   "children": [
+    {
+     "type": "panel",
+     "name": "Header",
+     "colour": "blue",
+     "size": [
+      1,
+      -24,
+      0,
+      78
+     ],
+     "pos": [
+      0.5,
+      0,
+      0,
+      14
+     ],
+     "anchor": [
+      0.5,
+      0
+     ],
+     "children": [
+      {
+       "type": "label",
+       "text": "SHOP",
+       "size": [
+        1,
+        0,
+        1,
+        0
+       ],
+       "textColour": "onDark",
+       "align": "center",
+       "textScale": 0.58,
+       "textStroke": 4
+      }
+     ]
+    },
+    {
+     "type": "frame",
+     "name": "Body",
+     "transparent": true,
+     "size": [
+      1,
+      -52,
+      1,
+      -134
+     ],
+     "pos": [
+      0.5,
+      0,
+      0,
+      118
+     ],
+     "anchor": [
+      0.5,
+      0
+     ],
+     "children": [
+      {
+       "type": "button",
+       "name": "TileItem",
+       "colour": "panelAlt",
+       "size": [
+        0,
+        210,
+        0,
+        250
+       ],
+       "aspect": 0.84,
+       "padding": 12,
+       "children": [
+        {
+         "type": "frame",
+         "name": "Well",
+         "colour": "slot",
+         "size": [
+          1,
+          -24,
+          0,
+          124
+         ],
+         "children": [
+          {
+           "type": "icon",
+           "icon": "coin",
+           "size": [
+            1,
+            -16,
+            1,
+            -16
+           ],
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ]
+          }
+         ]
+        },
+        {
+         "type": "label",
+         "text": "Item",
+         "size": [
+          1,
+          -24,
+          0,
+          36
+         ],
+         "textColour": "ink",
+         "align": "center",
+         "textScale": 0.68,
+         "pos": [
+          0,
+          0,
+          0,
+          136
+         ],
+         "textStroke": 0
+        },
+        {
+         "type": "panel",
+         "name": "Price",
+         "colour": "green",
+         "size": [
+          0,
+          170,
+          0,
+          46
+         ],
+         "padding": 7,
+         "layout": {
+          "type": "list",
+          "dir": "x",
+          "gap": 6,
+          "align": "center"
+         },
+         "children": [
+          {
+           "type": "icon",
+           "icon": "coin",
+           "size": [
+            0,
+            26,
+            0,
+            26
+           ]
+          },
+          {
+           "type": "label",
+           "text": "100",
+           "size": [
+            0,
+            100,
+            0,
+            28
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.9,
+           "textStroke": 4
+          }
+         ],
+         "pos": [
+          0.5,
+          0,
+          0,
+          180
+         ],
+         "anchor": [
+          0.5,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "type": "button",
+       "name": "TileItem",
+       "colour": "panelAlt",
+       "size": [
+        0,
+        210,
+        0,
+        250
+       ],
+       "aspect": 0.84,
+       "padding": 12,
+       "children": [
+        {
+         "type": "frame",
+         "name": "Well",
+         "colour": "slot",
+         "size": [
+          1,
+          -24,
+          0,
+          124
+         ],
+         "children": [
+          {
+           "type": "icon",
+           "icon": "coin",
+           "size": [
+            1,
+            -16,
+            1,
+            -16
+           ],
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ]
+          }
+         ]
+        },
+        {
+         "type": "label",
+         "text": "Item",
+         "size": [
+          1,
+          -24,
+          0,
+          36
+         ],
+         "textColour": "ink",
+         "align": "center",
+         "textScale": 0.68,
+         "pos": [
+          0,
+          0,
+          0,
+          136
+         ],
+         "textStroke": 0
+        },
+        {
+         "type": "panel",
+         "name": "Price",
+         "colour": "green",
+         "size": [
+          0,
+          170,
+          0,
+          46
+         ],
+         "padding": 7,
+         "layout": {
+          "type": "list",
+          "dir": "x",
+          "gap": 6,
+          "align": "center"
+         },
+         "children": [
+          {
+           "type": "icon",
+           "icon": "coin",
+           "size": [
+            0,
+            26,
+            0,
+            26
+           ]
+          },
+          {
+           "type": "label",
+           "text": "100",
+           "size": [
+            0,
+            100,
+            0,
+            28
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.9,
+           "textStroke": 4
+          }
+         ],
+         "pos": [
+          0.5,
+          0,
+          0,
+          180
+         ],
+         "anchor": [
+          0.5,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "type": "button",
+       "name": "TileItem",
+       "colour": "panelAlt",
+       "size": [
+        0,
+        210,
+        0,
+        250
+       ],
+       "aspect": 0.84,
+       "padding": 12,
+       "children": [
+        {
+         "type": "frame",
+         "name": "Well",
+         "colour": "slot",
+         "size": [
+          1,
+          -24,
+          0,
+          124
+         ],
+         "children": [
+          {
+           "type": "icon",
+           "icon": "coin",
+           "size": [
+            1,
+            -16,
+            1,
+            -16
+           ],
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ]
+          }
+         ]
+        },
+        {
+         "type": "label",
+         "text": "Item",
+         "size": [
+          1,
+          -24,
+          0,
+          36
+         ],
+         "textColour": "ink",
+         "align": "center",
+         "textScale": 0.68,
+         "pos": [
+          0,
+          0,
+          0,
+          136
+         ],
+         "textStroke": 0
+        },
+        {
+         "type": "panel",
+         "name": "Price",
+         "colour": "green",
+         "size": [
+          0,
+          170,
+          0,
+          46
+         ],
+         "padding": 7,
+         "layout": {
+          "type": "list",
+          "dir": "x",
+          "gap": 6,
+          "align": "center"
+         },
+         "children": [
+          {
+           "type": "icon",
+           "icon": "coin",
+           "size": [
+            0,
+            26,
+            0,
+            26
+           ]
+          },
+          {
+           "type": "label",
+           "text": "100",
+           "size": [
+            0,
+            100,
+            0,
+            28
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.9,
+           "textStroke": 4
+          }
+         ],
+         "pos": [
+          0.5,
+          0,
+          0,
+          180
+         ],
+         "anchor": [
+          0.5,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "type": "button",
+       "name": "TileItem",
+       "colour": "panelAlt",
+       "size": [
+        0,
+        210,
+        0,
+        250
+       ],
+       "aspect": 0.84,
+       "padding": 12,
+       "children": [
+        {
+         "type": "frame",
+         "name": "Well",
+         "colour": "slot",
+         "size": [
+          1,
+          -24,
+          0,
+          124
+         ],
+         "children": [
+          {
+           "type": "icon",
+           "icon": "coin",
+           "size": [
+            1,
+            -16,
+            1,
+            -16
+           ],
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ]
+          }
+         ]
+        },
+        {
+         "type": "label",
+         "text": "Item",
+         "size": [
+          1,
+          -24,
+          0,
+          36
+         ],
+         "textColour": "ink",
+         "align": "center",
+         "textScale": 0.68,
+         "pos": [
+          0,
+          0,
+          0,
+          136
+         ],
+         "textStroke": 0
+        },
+        {
+         "type": "panel",
+         "name": "Price",
+         "colour": "green",
+         "size": [
+          0,
+          170,
+          0,
+          46
+         ],
+         "padding": 7,
+         "layout": {
+          "type": "list",
+          "dir": "x",
+          "gap": 6,
+          "align": "center"
+         },
+         "children": [
+          {
+           "type": "icon",
+           "icon": "coin",
+           "size": [
+            0,
+            26,
+            0,
+            26
+           ]
+          },
+          {
+           "type": "label",
+           "text": "100",
+           "size": [
+            0,
+            100,
+            0,
+            28
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.9,
+           "textStroke": 4
+          }
+         ],
+         "pos": [
+          0.5,
+          0,
+          0,
+          180
+         ],
+         "anchor": [
+          0.5,
+          0
+         ]
+        }
+       ]
+      }
+     ],
+     "layout": {
+      "type": "grid",
+      "cell": [
+       0,
+       190,
+       0,
+       240
+      ],
+      "gap": 16,
+      "cols": 4
+     }
+    },
+    {
+     "type": "button",
+     "name": "Close",
+     "colour": "red",
+     "size": [
+      0,
+      88,
+      0,
+      88
+     ],
+     "children": [
+      {
+       "type": "icon",
+       "icon": "close",
+       "size": [
+        1,
+        0,
+        1,
+        0
+       ]
+      }
+     ],
+     "pos": [
+      1,
+      2,
+      0,
+      -10
+     ],
+     "anchor": [
+      1,
+      0
+     ],
+     "padding": 16,
+     "z": 3,
+     "overhang": true,
+     "closes": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1757 @@
+{
+ "name": "Index_pc",
+ "theme": "skills/roblox-ui-style/styles/raise-animals/theme.json",
+ "resolution": [
+  1280,
+  720
+ ],
+ "kind": "page",
+ "children": [
+  {
+   "type": "panel",
+   "name": "Window",
+   "colour": "panel",
+   "alpha": 0.22,
+   "modal": true,
+   "shadow": false,
+   "corner": 2,
+   "size": [
+    0,
+    640,
+    0,
+    470
+   ],
+   "pos": [
+    0.5,
+    0,
+    0.5,
+    10
+   ],
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "children": [
+    {
+     "type": "frame",
+     "name": "HeaderGroup",
+     "transparent": true,
+     "canvas": true,
+     "openFade": true,
+     "size": [
+      1,
+      16,
+      0,
+      72
+     ],
+     "pos": [
+      0.5,
+      0,
+      0,
+      -6
+     ],
+     "anchor": [
+      0.5,
+      0
+     ],
+     "z": 2,
+     "overhang": true,
+     "children": [
+      {
+       "type": "panel",
+       "name": "Header",
+       "colour": "hdrPink",
+       "size": [
+        1,
+        0,
+        0,
+        64
+       ],
+       "corner": 2,
+       "children": [
+        {
+         "type": "label",
+         "text": "Index",
+         "size": [
+          0,
+          110,
+          0,
+          34
+         ],
+         "textColour": "onDark",
+         "align": "left",
+         "textScale": 0.8,
+         "name": "Title",
+         "pos": [
+          0,
+          18,
+          0.5,
+          0
+         ],
+         "anchor": [
+          0,
+          0.5
+         ],
+         "textStroke": 3
+        },
+        {
+         "type": "panel",
+         "name": "Search",
+         "colour": "dark",
+         "shadow": false,
+         "size": [
+          0,
+          240,
+          0,
+          36
+         ],
+         "pos": [
+          0,
+          140,
+          0.5,
+          0
+         ],
+         "anchor": [
+          0,
+          0.5
+         ],
+         "children": [
+          {
+           "type": "label",
+           "text": "Search...",
+           "size": [
+            1,
+            0,
+            1,
+            -8
+           ],
+           "textColour": "inkSoft",
+           "align": "center",
+           "textScale": 0.8,
+           "textStroke": 0,
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ]
+          }
+         ]
+        },
+        {
+         "type": "button",
+         "name": "Close",
+         "colour": "red",
+         "size": [
+          0,
+          48,
+          0,
+          48
+         ],
+         "children": [
+          {
+           "type": "label",
+           "text": "X",
+           "size": [
+            1,
+            -10,
+            0,
+            30
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.85,
+           "textStroke": 3,
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ]
+          }
+         ],
+         "pos": [
+          1,
+          -8,
+          0.5,
+          0
+         ],
+         "anchor": [
+          1,
+          0.5
+         ],
+         "corner": 2,
+         "closes": true
+        }
+       ],
+       "depth": 0,
+       "lip": {
+        "height": 4,
+        "colour": "#7D1A37"
+       },
+       "rim": {
+        "width": 3,
+        "colour": "#FFFFFF",
+        "alpha": 0.6
+       },
+       "pattern": {
+        "name": "studs",
+        "colour": "#FFFFFF",
+        "opacity": 0.13,
+        "tile": 24
+       }
+      }
+     ]
+    },
+    {
+     "type": "frame",
+     "name": "Body",
+     "transparent": true,
+     "size": [
+      1,
+      -28,
+      1,
+      -86
+     ],
+     "pos": [
+      0.5,
+      0,
+      0,
+      72
+     ],
+     "anchor": [
+      0.5,
+      0
+     ],
+     "children": [
+      {
+       "type": "frame",
+       "name": "Nav",
+       "transparent": true,
+       "size": [
+        0,
+        118,
+        1,
+        0
+       ],
+       "layout": {
+        "type": "list",
+        "dir": "y",
+        "gap": 10,
+        "align": "start"
+       },
+       "children": [
+        {
+         "type": "label",
+         "text": "- Index -",
+         "size": [
+          0,
+          118,
+          0,
+          22
+         ],
+         "textColour": "accentText",
+         "align": "center",
+         "textScale": 0.8,
+         "textStroke": 3
+        },
+        {
+         "type": "button",
+         "name": "Animals",
+         "colour": "green",
+         "size": [
+          0,
+          118,
+          0,
+          34
+         ],
+         "children": [],
+         "text": "Animals",
+         "textScale": 0.8,
+         "textStroke": 4,
+         "captionSize": [
+          1,
+          -18,
+          0,
+          30
+         ],
+         "captionPos": [
+          0.5,
+          0,
+          0.5,
+          0
+         ],
+         "captionAnchor": [
+          0.5,
+          0.5
+         ],
+         "depth": 0,
+         "corner": 2,
+         "lip": {
+          "height": 4,
+          "colour": "#4E9C2C"
+         },
+         "rim": {
+          "width": 3,
+          "colour": "#FFFFFF",
+          "alpha": 0.6
+         },
+         "sheen": {
+          "image": "gloss",
+          "colour": "#E7FCD9",
+          "alpha": 0.8
+         },
+         "pattern": {
+          "name": "studs",
+          "colour": "#FFFFFF",
+          "opacity": 0.13,
+          "tile": 24
+         }
+        },
+        {
+         "type": "button",
+         "name": "Items",
+         "colour": "grey",
+         "size": [
+          0,
+          118,
+          0,
+          34
+         ],
+         "children": [],
+         "text": "Items",
+         "textScale": 0.8,
+         "textStroke": 4,
+         "captionSize": [
+          1,
+          -18,
+          0,
+          30
+         ],
+         "captionPos": [
+          0.5,
+          0,
+          0.5,
+          0
+         ],
+         "captionAnchor": [
+          0.5,
+          0.5
+         ],
+         "depth": 0,
+         "corner": 2,
+         "lip": {
+          "height": 4,
+          "colour": "#585858"
+         },
+         "rim": {
+          "width": 3,
+          "colour": "#FFFFFF",
+          "alpha": 0.6
+         },
+         "pattern": {
+          "name": "studs",
+          "colour": "#FFFFFF",
+          "opacity": 0.13,
+          "tile": 24
+         }
+        },
+        {
+         "type": "button",
+         "name": "Foods",
+         "colour": "grey",
+         "size": [
+          0,
+          118,
+          0,
+          34
+         ],
+         "children": [],
+         "text": "Foods",
+         "textScale": 0.8,
+         "textStroke": 4,
+         "captionSize": [
+          1,
+          -18,
+          0,
+          30
+         ],
+         "captionPos": [
+          0.5,
+          0,
+          0.5,
+          0
+         ],
+         "captionAnchor": [
+          0.5,
+          0.5
+         ],
+         "depth": 0,
+         "corner": 2,
+         "lip": {
+          "height": 4,
+          "colour": "#585858"
+         },
+         "rim": {
+          "width": 3,
+          "colour": "#FFFFFF",
+          "alpha": 0.6
+         },
+         "pattern": {
+          "name": "studs",
+          "colour": "#FFFFFF",
+          "opacity": 0.13,
+          "tile": 24
+         }
+        },
+        {
+         "type": "button",
+         "name": "Lassos",
+         "colour": "grey",
+         "size": [
+          0,
+          118,
+          0,
+          34
+         ],
+         "children": [],
+         "text": "Lassos",
+         "textScale": 0.8,
+         "textStroke": 4,
+         "captionSize": [
+          1,
+          -18,
+          0,
+          30
+         ],
+         "captionPos": [
+          0.5,
+          0,
+          0.5,
+          0
+         ],
+         "captionAnchor": [
+          0.5,
+          0.5
+         ],
+         "depth": 0,
+         "corner": 2,
+         "lip": {
+          "height": 4,
+          "colour": "#585858"
+         },
+         "rim": {
+          "width": 3,
+          "colour": "#FFFFFF",
+          "alpha": 0.6
+         },
+         "pattern": {
+          "name": "studs",
+          "colour": "#FFFFFF",
+          "opacity": 0.13,
+          "tile": 24
+         }
+        }
+       ]
+      },
+      {
+       "type": "frame",
+       "name": "Grid",
+       "transparent": true,
+       "size": [
+        0,
+        394,
+        1,
+        0
+       ],
+       "pos": [
+        1,
+        0,
+        0,
+        0
+       ],
+       "anchor": [
+        1,
+        0
+       ],
+       "layout": {
+        "type": "grid",
+        "cell": [
+         91,
+         91
+        ],
+        "gap": 10,
+        "cols": 4
+       },
+       "children": [
+        {
+         "type": "button",
+         "name": "TileBuffalo",
+         "colour": "common",
+         "size": [
+          0,
+          91,
+          0,
+          91
+         ],
+         "aspect": 1.0,
+         "shine": true,
+         "children": [
+          {
+           "type": "frame",
+           "name": "IconSlot",
+           "transparent": true,
+           "size": [
+            0,
+            56,
+            0,
+            56
+           ],
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ],
+           "overhang": true
+          },
+          {
+           "type": "label",
+           "text": "1 in 9",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            0,
+            3
+           ],
+           "anchor": [
+            0.5,
+            0
+           ],
+           "z": 1,
+           "textStroke": 3
+          },
+          {
+           "type": "label",
+           "text": "Buffalo",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            1,
+            -3
+           ],
+           "anchor": [
+            0.5,
+            1
+           ],
+           "z": 1,
+           "textStroke": 3
+          }
+         ],
+         "depth": 0,
+         "corner": 2,
+         "lip": {
+          "height": 4,
+          "colour": "#4B8627"
+         },
+         "rim": {
+          "width": 3,
+          "colour": "#FFFFFF",
+          "alpha": 0.6
+         },
+         "pattern": {
+          "name": "studs",
+          "colour": "#FFFFFF",
+          "opacity": 0.22,
+          "tile": 45.5
+         }
+        },
+        {
+         "type": "button",
+         "name": "TileOstrich",
+         "colour": "common",
+         "size": [
+          0,
+          91,
+          0,
+          91
+         ],
+         "aspect": 1.0,
+         "shine": true,
+         "children": [
+          {
+           "type": "frame",
+           "name": "IconSlot",
+           "transparent": true,
+           "size": [
+            0,
+            56,
+            0,
+            56
+           ],
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ],
+           "overhang": true
+          },
+          {
+           "type": "label",
+           "text": "1 in 11",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            0,
+            3
+           ],
+           "anchor": [
+            0.5,
+            0
+           ],
+           "z": 1,
+           "textStroke": 3
+          },
+          {
+           "type": "label",
+           "text": "Ostrich",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            1,
+            -3
+           ],
+           "anchor": [
+            0.5,
+            1
+           ],
+           "z": 1,
+           "textStroke": 3
+          }
+         ],
+         "depth": 0,
+         "corner": 2,
+         "lip": {
+          "height": 4,
+          "colour": "#4B8627"
+         },
+         "rim": {
+          "width": 3,
+          "colour": "#FFFFFF",
+          "alpha": 0.6
+         },
+         "pattern": {
+          "name": "studs",
+          "colour": "#FFFFFF",
+          "opacity": 0.22,
+          "tile": 45.5
+         }
+        },
+        {
+         "type": "button",
+         "name": "TileSpider",
+         "colour": "common",
+         "size": [
+          0,
+          91,
+          0,
+          91
+         ],
+         "aspect": 1.0,
+         "shine": true,
+         "children": [
+          {
+           "type": "frame",
+           "name": "IconSlot",
+           "transparent": true,
+           "size": [
+            0,
+            56,
+            0,
+            56
+           ],
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ],
+           "overhang": true
+          },
+          {
+           "type": "label",
+           "text": "1 in 13",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            0,
+            3
+           ],
+           "anchor": [
+            0.5,
+            0
+           ],
+           "z": 1,
+           "textStroke": 3
+          },
+          {
+           "type": "label",
+           "text": "Spider",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            1,
+            -3
+           ],
+           "anchor": [
+            0.5,
+            1
+           ],
+           "z": 1,
+           "textStroke": 3
+          }
+         ],
+         "depth": 0,
+         "corner": 2,
+         "lip": {
+          "height": 4,
+          "colour": "#4B8627"
+         },
+         "rim": {
+          "width": 3,
+          "colour": "#FFFFFF",
+          "alpha": 0.6
+         },
+         "pattern": {
+          "name": "studs",
+          "colour": "#FFFFFF",
+          "opacity": 0.22,
+          "tile": 45.5
+         }
+        },
+        {
+         "type": "button",
+         "name": "TileToucan",
+         "colour": "rare",
+         "size": [
+          0,
+          91,
+          0,
+          91
+         ],
+         "aspect": 1.0,
+         "shine": true,
+         "children": [
+          {
+           "type": "frame",
+           "name": "IconSlot",
+           "transparent": true,
+           "size": [
+            0,
+            56,
+            0,
+            56
+           ],
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ],
+           "overhang": true
+          },
+          {
+           "type": "label",
+           "text": "1 in 21",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            0,
+            3
+           ],
+           "anchor": [
+            0.5,
+            0
+           ],
+           "z": 1,
+           "textStroke": 3
+          },
+          {
+           "type": "label",
+           "text": "Toucan",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            1,
+            -3
+           ],
+           "anchor": [
+            0.5,
+            1
+           ],
+           "z": 1,
+           "textStroke": 3
+          }
+         ],
+         "depth": 0,
+         "corner": 2,
+         "lip": {
+          "height": 4,
+          "colour": "#2E6883"
+         },
+         "rim": {
+          "width": 3,
+          "colour": "#FFFFFF",
+          "alpha": 0.6
+         },
+         "pattern": {
+          "name": "studs",
+          "colour": "#FFFFFF",
+          "opacity": 0.22,
+          "tile": 45.5
+         }
+        },
+        {
+         "type": "button",
+         "name": "TileSeal",
+         "colour": "rare",
+         "size": [
+          0,
+          91,
+          0,
+          91
+         ],
+         "aspect": 1.0,
+         "shine": true,
+         "children": [
+          {
+           "type": "frame",
+           "name": "IconSlot",
+           "transparent": true,
+           "size": [
+            0,
+            56,
+            0,
+            56
+           ],
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ],
+           "overhang": true
+          },
+          {
+           "type": "label",
+           "text": "1 in 26",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            0,
+            3
+           ],
+           "anchor": [
+            0.5,
+            0
+           ],
+           "z": 1,
+           "textStroke": 3
+          },
+          {
+           "type": "label",
+           "text": "Seal",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            1,
+            -3
+           ],
+           "anchor": [
+            0.5,
+            1
+           ],
+           "z": 1,
+           "textStroke": 3
+          }
+         ],
+         "depth": 0,
+         "corner": 2,
+         "lip": {
+          "height": 4,
+          "colour": "#2E6883"
+         },
+         "rim": {
+          "width": 3,
+          "colour": "#FFFFFF",
+          "alpha": 0.6
+         },
+         "pattern": {
+          "name": "studs",
+          "colour": "#FFFFFF",
+          "opacity": 0.22,
+          "tile": 45.5
+         }
+        },
+        {
+         "type": "button",
+         "name": "TileOwl",
+         "colour": "rare",
+         "size": [
+          0,
+          91,
+          0,
+          91
+         ],
+         "aspect": 1.0,
+         "shine": true,
+         "children": [
+          {
+           "type": "frame",
+           "name": "IconSlot",
+           "transparent": true,
+           "size": [
+            0,
+            56,
+            0,
+            56
+           ],
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ],
+           "overhang": true
+          },
+          {
+           "type": "label",
+           "text": "1 in 29",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            0,
+            3
+           ],
+           "anchor": [
+            0.5,
+            0
+           ],
+           "z": 1,
+           "textStroke": 3
+          },
+          {
+           "type": "label",
+           "text": "Owl",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            1,
+            -3
+           ],
+           "anchor": [
+            0.5,
+            1
+           ],
+           "z": 1,
+           "textStroke": 3
+          }
+         ],
+         "depth": 0,
+         "corner": 2,
+         "lip": {
+          "height": 4,
+          "colour": "#2E6883"
+         },
+         "rim": {
+          "width": 3,
+          "colour": "#FFFFFF",
+          "alpha": 0.6
+         },
+         "pattern": {
+          "name": "studs",
+          "colour": "#FFFFFF",
+          "opacity": 0.22,
+          "tile": 45.5
+         }
+        },
+        {
+         "type": "button",
+         "name": "TileGiraffe",
+         "colour": "epic",
+         "size": [
+          0,
+          91,
+          0,
+          91
+         ],
+         "aspect": 1.0,
+         "shine": true,
+         "children": [
+          {
+           "type": "frame",
+           "name": "IconSlot",
+           "transparent": true,
+           "size": [
+            0,
+            56,
+            0,
+            56
+           ],
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ],
+           "overhang": true
+          },
+          {
+           "type": "label",
+           "text": "1 in 21",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            0,
+            3
+           ],
+           "anchor": [
+            0.5,
+            0
+           ],
+           "z": 1,
+           "textStroke": 3
+          },
+          {
+           "type": "label",
+           "text": "Giraffe",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            1,
+            -3
+           ],
+           "anchor": [
+            0.5,
+            1
+           ],
+           "z": 1,
+           "textStroke": 3
+          }
+         ],
+         "depth": 0,
+         "corner": 2,
+         "lip": {
+          "height": 4,
+          "colour": "#6B167D"
+         },
+         "rim": {
+          "width": 3,
+          "colour": "#FFFFFF",
+          "alpha": 0.6
+         },
+         "pattern": {
+          "name": "studs",
+          "colour": "#FFFFFF",
+          "opacity": 0.22,
+          "tile": 45.5
+         }
+        },
+        {
+         "type": "button",
+         "name": "TileHippo",
+         "colour": "epic",
+         "size": [
+          0,
+          91,
+          0,
+          91
+         ],
+         "aspect": 1.0,
+         "shine": true,
+         "children": [
+          {
+           "type": "frame",
+           "name": "IconSlot",
+           "transparent": true,
+           "size": [
+            0,
+            56,
+            0,
+            56
+           ],
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ],
+           "overhang": true
+          },
+          {
+           "type": "label",
+           "text": "1 in 53",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            0,
+            3
+           ],
+           "anchor": [
+            0.5,
+            0
+           ],
+           "z": 1,
+           "textStroke": 3
+          },
+          {
+           "type": "label",
+           "text": "Hippo",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            1,
+            -3
+           ],
+           "anchor": [
+            0.5,
+            1
+           ],
+           "z": 1,
+           "textStroke": 3
+          }
+         ],
+         "depth": 0,
+         "corner": 2,
+         "lip": {
+          "height": 4,
+          "colour": "#6B167D"
+         },
+         "rim": {
+          "width": 3,
+          "colour": "#FFFFFF",
+          "alpha": 0.6
+         },
+         "pattern": {
+          "name": "studs",
+          "colour": "#FFFFFF",
+          "opacity": 0.22,
+          "tile": 45.5
+         }
+        },
+        {
+         "type": "button",
+         "name": "TileTiger",
+         "colour": "legendary",
+         "size": [
+          0,
+          91,
+          0,
+          91
+         ],
+         "aspect": 1.0,
+         "shine": true,
+         "children": [
+          {
+           "type": "frame",
+           "name": "IconSlot",
+           "transparent": true,
+           "size": [
+            0,
+            56,
+            0,
+            56
+           ],
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ],
+           "overhang": true
+          },
+          {
+           "type": "label",
+           "text": "1 in 99",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            0,
+            3
+           ],
+           "anchor": [
+            0.5,
+            0
+           ],
+           "z": 1,
+           "textStroke": 3
+          },
+          {
+           "type": "label",
+           "text": "Tiger",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            1,
+            -3
+           ],
+           "anchor": [
+            0.5,
+            1
+           ],
+           "z": 1,
+           "textStroke": 3
+          }
+         ],
+         "depth": 0,
+         "corner": 2,
+         "lip": {
+          "height": 4,
+          "colour": "#9E3724"
+         },
+         "rim": {
+          "width": 3,
+          "colour": "#FFFFFF",
+          "alpha": 0.6
+         },
+         "pattern": {
+          "name": "studs",
+          "colour": "#FFFFFF",
+          "opacity": 0.22,
+          "tile": 45.5
+         }
+        },
+        {
+         "type": "button",
+         "name": "TileDragon",
+         "colour": "rainbow",
+         "size": [
+          0,
+          91,
+          0,
+          91
+         ],
+         "aspect": 1.0,
+         "shine": true,
+         "children": [
+          {
+           "type": "frame",
+           "name": "IconSlot",
+           "transparent": true,
+           "size": [
+            0,
+            56,
+            0,
+            56
+           ],
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ],
+           "overhang": true
+          },
+          {
+           "type": "label",
+           "text": "1 in 250",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            0,
+            3
+           ],
+           "anchor": [
+            0.5,
+            0
+           ],
+           "z": 1,
+           "textStroke": 3
+          },
+          {
+           "type": "label",
+           "text": "Dragon",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            1,
+            -3
+           ],
+           "anchor": [
+            0.5,
+            1
+           ],
+           "z": 1,
+           "textStroke": 3
+          }
+         ],
+         "depth": 0,
+         "corner": 2,
+         "lip": {
+          "height": 4,
+          "colour": "#8B1E85"
+         },
+         "rim": {
+          "width": 3,
+          "colour": "#FFFFFF",
+          "alpha": 0.6
+         },
+         "sheen": {
+          "image": "split",
+          "colour": "#FFFFFF",
+          "alpha": 0.28
+         },
+         "pattern": {
+          "name": "studs",
+          "colour": "#FFFFFF",
+          "opacity": 0.22,
+          "tile": 45.5
+         }
+        },
+        {
+         "type": "button",
+         "name": "TileCrab",
+         "colour": "epic",
+         "size": [
+          0,
+          91,
+          0,
+          91
+         ],
+         "aspect": 1.0,
+         "shine": true,
+         "children": [
+          {
+           "type": "frame",
+           "name": "IconSlot",
+           "transparent": true,
+           "size": [
+            0,
+            56,
+            0,
+            56
+           ],
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ],
+           "overhang": true
+          },
+          {
+           "type": "label",
+           "text": "1 in 26",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            0,
+            3
+           ],
+           "anchor": [
+            0.5,
+            0
+           ],
+           "z": 1,
+           "textStroke": 3
+          },
+          {
+           "type": "label",
+           "text": "Crab",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            1,
+            -3
+           ],
+           "anchor": [
+            0.5,
+            1
+           ],
+           "z": 1,
+           "textStroke": 3
+          }
+         ],
+         "depth": 0,
+         "corner": 2,
+         "lip": {
+          "height": 4,
+          "colour": "#6B167D"
+         },
+         "rim": {
+          "width": 3,
+          "colour": "#FFFFFF",
+          "alpha": 0.6
+         },
+         "pattern": {
+          "name": "studs",
+          "colour": "#FFFFFF",
+          "opacity": 0.22,
+          "tile": 45.5
+         }
+        },
+        {
+         "type": "button",
+         "name": "TileTurtle",
+         "colour": "rare",
+         "size": [
+          0,
+          91,
+          0,
+          91
+         ],
+         "aspect": 1.0,
+         "shine": true,
+         "children": [
+          {
+           "type": "frame",
+           "name": "IconSlot",
+           "transparent": true,
+           "size": [
+            0,
+            56,
+            0,
+            56
+           ],
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ],
+           "overhang": true
+          },
+          {
+           "type": "label",
+           "text": "1 in 35",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            0,
+            3
+           ],
+           "anchor": [
+            0.5,
+            0
+           ],
+           "z": 1,
+           "textStroke": 3
+          },
+          {
+           "type": "label",
+           "text": "Turtle",
+           "size": [
+            1,
+            -6,
+            0,
+            20
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.8,
+           "pos": [
+            0.5,
+            0,
+            1,
+            -3
+           ],
+           "anchor": [
+            0.5,
+            1
+           ],
+           "z": 1,
+           "textStroke": 3
+          }
+         ],
+         "depth": 0,
+         "corner": 2,
+         "lip": {
+          "height": 4,
+          "colour": "#2E6883"
+         },
+         "rim": {
+          "width": 3,
+          "colour": "#FFFFFF",
+          "alpha": 0.6
+         },
+         "pattern": {
+          "name": "studs",
+          "colour": "#FFFFFF",
+          "opacity": 0.22,
+          "tile": 45.5
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "device": "pc",
+ "page": "Index"
+}

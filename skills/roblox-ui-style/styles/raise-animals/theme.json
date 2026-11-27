@@ -1,0 +1,184 @@
+{
+  "_comment": "raise-animals: learned 2026-10-24 from 10 in-game screenshots and 3 screen recordings of Raise Animals 2 (place 131471702049565). Every hex was sampled with colours.py; gradients are [top, bottom], multi-stop ones {stops, angle}. Sizes are PC sizes at the 1280x720 reference; kit.py scales them per device. Motion was MEASURED from 60fps recordings with track.py, except backdrop.blur and shine.opacity/width, which are judged by eye. Palette re-matched 2026-10-24 by rebuilding each component in Figma over RA2 cuts. Third pass (user feedback): rim + gloss image + faint studs, saturated bodies, round text joins. Fourth pass (user feedback): Gotham Black text with a bottom-right shadow copy (black counters), square outline corners, white translucent rim, 4x4 two-tone studs aligned to tiles, corner-weighted glare, icons removed for now.",
+  "font": "GothamBlack",
+  "stroke": 3.5,
+  "textStroke": 3,
+  "corner": 0.08,
+  "shadowOffset": 5,
+  "outline": "#000000",
+  "backdrop": [
+    "#E15E2C",
+    "#61280F"
+  ],
+  "palette": {
+    "panel": [
+      "#16131E",
+      "#0E0B12"
+    ],
+    "panelAlt": [
+      "#1E1B29",
+      "#1A1724"
+    ],
+    "slot": "#0A090E",
+    "rowEdge": "#3E3E3E",
+    "hdrOrange": [
+      "#FFE768",
+      "#FD8C2E"
+    ],
+    "hdrBlue": [
+      "#5BD7DE",
+      "#3688FA"
+    ],
+    "hdrPink": [
+      "#991E1C",
+      "#C92A59"
+    ],
+    "hdrGreen": [
+      "#E3FF4E",
+      "#81FC4E"
+    ],
+    "hdrPurple": [
+      "#EF67FF",
+      "#710CE3"
+    ],
+    "cardBlue": [
+      "#AEF9FF",
+      "#64C7FD"
+    ],
+    "cardOrange": [
+      "#FFB138",
+      "#FF7E32"
+    ],
+    "cardTan": [
+      "#F5A934",
+      "#744611"
+    ],
+    "cardCrimson": [
+      "#F3645E",
+      "#B21E50"
+    ],
+    "green": [
+      "#91E43F",
+      "#7DFC47"
+    ],
+    "gold": [
+      "#FFCE6F",
+      "#D7953C"
+    ],
+    "red": [
+      "#FF514A",
+      "#C7211C"
+    ],
+    "blue": [
+      "#4E98DB",
+      "#3E84FA"
+    ],
+    "grey": [
+      "#3C3C3C",
+      "#8E8E8E"
+    ],
+    "dark": "#1F1C2B",
+    "badge": "#C74939",
+    "common": [
+      "#101604",
+      "#79D83F"
+    ],
+    "rare": [
+      "#12121B",
+      "#4BA8D4"
+    ],
+    "epic": [
+      "#1E061C",
+      "#AD24CA"
+    ],
+    "legendary": [
+      "#220907",
+      "#FF593A"
+    ],
+    "cash": "#8AFC4D",
+    "statText": "#FBE897",
+    "accentText": "#FFFE54",
+    "cream": "#FBE897",
+    "purple": [
+      "#C530F6",
+      "#8C1DEF"
+    ],
+    "ink": "#FFFFFF",
+    "inkSoft": "#8D8D8D",
+    "onDark": "#FFFFFF",
+    "rainbow": {
+      "stops": [
+        "#4497EE",
+        "#1537F5",
+        "#8523F5",
+        "#E030D6"
+      ],
+      "angle": 0
+    },
+    "goldText": [
+      "#F8D247",
+      "#F2A93B",
+      "#EC622A"
+    ],
+    "prismText": [
+      "#9DFC92",
+      "#77FBE8",
+      "#6CA3F8",
+      "#8A71F7",
+      "#E2515D"
+    ],
+    "rim": [
+      "#FFFFFF",
+      "#C4C4C8"
+    ]
+  },
+  "highlight": false,
+  "motion": {
+    "hover": {
+      "scale": 1.08,
+      "rotate": 0,
+      "time": 0.16,
+      "style": "Back",
+      "darken": 0.16,
+      "glare": true,
+      "push": 5
+    },
+    "press": {
+      "scale": 0.93,
+      "time": 0.06
+    },
+    "open": {
+      "style": "slide",
+      "time": 0.28,
+      "offset": 40,
+      "easing": "Back",
+      "fadeDelay": 0.22,
+      "fadeTime": 0.16
+    },
+    "close": {
+      "style": "instant"
+    },
+    "backdrop": {
+      "dim": 0.63,
+      "blur": 12,
+      "time": 0.2
+    },
+    "shine": {
+      "min": 2,
+      "max": 5,
+      "time": 0.25,
+      "opacity": 0.55,
+      "width": 0.18
+    }
+  },
+  "textJoin": "Round",
+  "strokeJoin": "Round",
+  "textShadow": {
+    "offset": [
+      1,
+      2
+    ],
+    "stroke": 3.5,
+    "faceStroke": 1.5
+  }
+}

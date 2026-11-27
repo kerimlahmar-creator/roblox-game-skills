@@ -1,0 +1,551 @@
+{
+ "name": "Upgrade_pc",
+ "theme": "skills/roblox-ui-style/styles/raise-animals/theme.json",
+ "resolution": [
+  1280,
+  720
+ ],
+ "kind": "page",
+ "children": [
+  {
+   "type": "panel",
+   "name": "Window",
+   "colour": "panel",
+   "alpha": 0.22,
+   "modal": true,
+   "shadow": false,
+   "corner": 2,
+   "size": [
+    0,
+    620,
+    0,
+    400
+   ],
+   "pos": [
+    0.5,
+    0,
+    0.5,
+    10
+   ],
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "children": [
+    {
+     "type": "frame",
+     "name": "HeaderGroup",
+     "transparent": true,
+     "canvas": true,
+     "openFade": true,
+     "size": [
+      1,
+      16,
+      0,
+      72
+     ],
+     "pos": [
+      0.5,
+      0,
+      0,
+      -6
+     ],
+     "anchor": [
+      0.5,
+      0
+     ],
+     "z": 2,
+     "overhang": true,
+     "children": [
+      {
+       "type": "panel",
+       "name": "Header",
+       "colour": "hdrGreen",
+       "size": [
+        1,
+        0,
+        0,
+        64
+       ],
+       "corner": 2,
+       "children": [
+        {
+         "type": "label",
+         "text": "Upgrade",
+         "size": [
+          0,
+          300,
+          0,
+          34
+         ],
+         "textColour": "onDark",
+         "align": "left",
+         "textScale": 0.8,
+         "name": "Title",
+         "pos": [
+          0,
+          18,
+          0.5,
+          0
+         ],
+         "anchor": [
+          0,
+          0.5
+         ],
+         "textStroke": 3
+        },
+        {
+         "type": "button",
+         "name": "Close",
+         "colour": "red",
+         "size": [
+          0,
+          48,
+          0,
+          48
+         ],
+         "children": [
+          {
+           "type": "label",
+           "text": "X",
+           "size": [
+            1,
+            -10,
+            0,
+            30
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.85,
+           "textStroke": 3,
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ]
+          }
+         ],
+         "pos": [
+          1,
+          -8,
+          0.5,
+          0
+         ],
+         "anchor": [
+          1,
+          0.5
+         ],
+         "corner": 2,
+         "closes": true
+        }
+       ],
+       "depth": 0,
+       "lip": {
+        "height": 4,
+        "colour": "#509C30"
+       },
+       "rim": {
+        "width": 3,
+        "colour": "#FFFFFF",
+        "alpha": 0.6
+       },
+       "sheen": {
+        "image": "gloss",
+        "colour": "#F0FFDC",
+        "alpha": 0.8
+       },
+       "pattern": {
+        "name": "studs",
+        "colour": "#FFFFFF",
+        "opacity": 0.13,
+        "tile": 24
+       }
+      }
+     ]
+    },
+    {
+     "type": "frame",
+     "name": "Body",
+     "transparent": true,
+     "size": [
+      1,
+      -28,
+      1,
+      -86
+     ],
+     "pos": [
+      0.5,
+      0,
+      0,
+      72
+     ],
+     "anchor": [
+      0.5,
+      0
+     ],
+     "children": [
+      {
+       "type": "panel",
+       "name": "Card",
+       "colour": "cardBlue",
+       "padding": 12,
+       "size": [
+        1,
+        0,
+        0,
+        132
+       ],
+       "children": [
+        {
+         "type": "frame",
+         "name": "Well",
+         "colour": "dark",
+         "size": [
+          0,
+          108,
+          0,
+          108
+         ],
+         "children": [
+          {
+           "type": "frame",
+           "name": "IconSlot",
+           "transparent": true,
+           "size": [
+            1,
+            -28,
+            1,
+            -28
+           ],
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ]
+          }
+         ]
+        },
+        {
+         "type": "label",
+         "text": "Upgrade Plot",
+         "size": [
+          1,
+          -276,
+          0,
+          26
+         ],
+         "textColour": "onDark",
+         "align": "left",
+         "textScale": 0.8,
+         "pos": [
+          0,
+          120,
+          0,
+          0
+         ],
+         "textStroke": 3
+        },
+        {
+         "type": "label",
+         "text": "Plot Max 5 > 6",
+         "size": [
+          1,
+          -276,
+          0,
+          20
+         ],
+         "textColour": "onDark",
+         "align": "left",
+         "textScale": 0.8,
+         "textStroke": 2,
+         "pos": [
+          0,
+          120,
+          0,
+          34
+         ]
+        },
+        {
+         "type": "button",
+         "name": "Buy",
+         "colour": "green",
+         "size": [
+          0,
+          144,
+          0,
+          46
+         ],
+         "children": [],
+         "text": "1M$",
+         "textScale": 0.8,
+         "textStroke": 4,
+         "captionSize": [
+          1,
+          -18,
+          0,
+          30
+         ],
+         "captionPos": [
+          0.5,
+          0,
+          0.5,
+          0
+         ],
+         "captionAnchor": [
+          0.5,
+          0.5
+         ],
+         "depth": 0,
+         "corner": 2,
+         "lip": {
+          "height": 4,
+          "colour": "#4E9C2C"
+         },
+         "rim": {
+          "width": 3,
+          "colour": "#FFFFFF",
+          "alpha": 0.6
+         },
+         "sheen": {
+          "image": "gloss",
+          "colour": "#E7FCD9",
+          "alpha": 0.8
+         },
+         "pattern": {
+          "name": "studs",
+          "colour": "#FFFFFF",
+          "opacity": 0.13,
+          "tile": 24
+         },
+         "pos": [
+          1,
+          0,
+          1,
+          0
+         ],
+         "anchor": [
+          1,
+          1
+         ]
+        }
+       ],
+       "depth": 0,
+       "corner": 2,
+       "lip": {
+        "height": 4,
+        "colour": "#3E7B9D"
+       },
+       "rim": {
+        "width": 3,
+        "colour": "#FFFFFF",
+        "alpha": 0.6
+       },
+       "sheen": {
+        "image": "gloss",
+        "colour": "#E7F9FF",
+        "alpha": 0.8
+       },
+       "pattern": {
+        "name": "studs",
+        "colour": "#FFFFFF",
+        "opacity": 0.13,
+        "tile": 24
+       }
+      },
+      {
+       "type": "panel",
+       "name": "Card",
+       "colour": "cardOrange",
+       "padding": 12,
+       "size": [
+        1,
+        0,
+        0,
+        132
+       ],
+       "children": [
+        {
+         "type": "frame",
+         "name": "Well",
+         "colour": "dark",
+         "size": [
+          0,
+          108,
+          0,
+          108
+         ],
+         "children": [
+          {
+           "type": "frame",
+           "name": "IconSlot",
+           "transparent": true,
+           "size": [
+            1,
+            -28,
+            1,
+            -28
+           ],
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ]
+          }
+         ]
+        },
+        {
+         "type": "label",
+         "text": "Zoo Food Chute",
+         "size": [
+          1,
+          -276,
+          0,
+          26
+         ],
+         "textColour": "onDark",
+         "align": "left",
+         "textScale": 0.8,
+         "pos": [
+          0,
+          120,
+          0,
+          0
+         ],
+         "textStroke": 3
+        },
+        {
+         "type": "label",
+         "text": "Feeds pets for you",
+         "size": [
+          1,
+          -276,
+          0,
+          20
+         ],
+         "textColour": "onDark",
+         "align": "left",
+         "textScale": 0.8,
+         "textStroke": 2,
+         "pos": [
+          0,
+          120,
+          0,
+          34
+         ]
+        },
+        {
+         "type": "button",
+         "name": "Buy",
+         "colour": "green",
+         "size": [
+          0,
+          144,
+          0,
+          46
+         ],
+         "children": [],
+         "text": "5M$",
+         "textScale": 0.8,
+         "textStroke": 4,
+         "captionSize": [
+          1,
+          -18,
+          0,
+          30
+         ],
+         "captionPos": [
+          0.5,
+          0,
+          0.5,
+          0
+         ],
+         "captionAnchor": [
+          0.5,
+          0.5
+         ],
+         "depth": 0,
+         "corner": 2,
+         "lip": {
+          "height": 4,
+          "colour": "#4E9C2C"
+         },
+         "rim": {
+          "width": 3,
+          "colour": "#FFFFFF",
+          "alpha": 0.6
+         },
+         "sheen": {
+          "image": "gloss",
+          "colour": "#E7FCD9",
+          "alpha": 0.8
+         },
+         "pattern": {
+          "name": "studs",
+          "colour": "#FFFFFF",
+          "opacity": 0.13,
+          "tile": 24
+         },
+         "pos": [
+          1,
+          0,
+          1,
+          0
+         ],
+         "anchor": [
+          1,
+          1
+         ]
+        }
+       ],
+       "depth": 0,
+       "corner": 2,
+       "lip": {
+        "height": 4,
+        "colour": "#9E4E1F"
+       },
+       "rim": {
+        "width": 3,
+        "colour": "#FFFFFF",
+        "alpha": 0.6
+       },
+       "sheen": {
+        "image": "gloss",
+        "colour": "#FFEAD7",
+        "alpha": 0.8
+       },
+       "pattern": {
+        "name": "studs",
+        "colour": "#FFFFFF",
+        "opacity": 0.13,
+        "tile": 24
+       }
+      }
+     ],
+     "layout": {
+      "type": "list",
+      "dir": "y",
+      "gap": 12,
+      "align": "start"
+     }
+    }
+   ]
+  }
+ ],
+ "device": "pc",
+ "page": "Upgrade"
+}

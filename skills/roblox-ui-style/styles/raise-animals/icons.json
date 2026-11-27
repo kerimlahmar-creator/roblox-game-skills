@@ -1,0 +1,96 @@
+{
+  "_comment": "raise-animals icon set for roblox-ui's gen_icons_cf.py. Glossy 3D toy objects with a dark outline (STYLE.md > Icons). The head/tail replace the default flat-vector framing; both keep 'ONE single object' and 'plain flat grey', which icon_cutout.py relies on. Prompts stay short: the model drops everything past 77 tokens without saying so. 'star' is not here - glyphs.py draws it. Icons are this style's OWN drawings of generic objects, never Raise Animals 2's art. No drop shadow in the tail: roblox-ui adds one consistent shadow itself, and a baked grey shadow reads as a muddy halo on the dark panels. No white or grey subjects - they cannot be separated from the grey backdrop (the bowl and candy-corn tip were eaten).",
+  "head": "glossy 3D cartoon game icon, ONE single object, centered on plain flat grey",
+  "tail": "thick dark outline, saturated colours, glossy highlight, no drop shadow, no text",
+  "style": "chunky toy-like",
+  "width": 1024,
+  "height": 1024,
+  "steps": 4,
+  "assets": [
+    {
+      "name": "cash",
+      "group": "currency",
+      "prompt": "a thick stack of green paper money bills with a gold band"
+    },
+    {
+      "name": "candy",
+      "group": "currency",
+      "prompt": "a candy corn with yellow tip, orange middle, gold base"
+    },
+    {
+      "name": "basket",
+      "group": "hud",
+      "prompt": "a blue shopping basket with a handle"
+    },
+    {
+      "name": "joystick",
+      "group": "hud",
+      "prompt": "an arcade joystick with a red ball top"
+    },
+    {
+      "name": "upgrade",
+      "group": "hud",
+      "prompt": "a floating green shield badge with an upward arrow"
+    },
+    {
+      "name": "lasso",
+      "group": "hud",
+      "prompt": "a coiled brown rope lasso loop"
+    },
+    {
+      "name": "book",
+      "group": "hud",
+      "prompt": "a closed red book with a gold bookmark"
+    },
+    {
+      "name": "pumpkin",
+      "group": "hud",
+      "prompt": "a carved orange jack-o-lantern pumpkin"
+    },
+    {
+      "name": "magnifier",
+      "group": "hud",
+      "prompt": "a magnifying glass, purple handle, round lens"
+    },
+    {
+      "name": "barn",
+      "group": "hud",
+      "prompt": "a small red farm barn with a white door"
+    },
+    {
+      "name": "target",
+      "group": "hud",
+      "prompt": "a red and white round target with a dart"
+    },
+    {
+      "name": "bowl",
+      "group": "item",
+      "prompt": "a blue pet bowl full of brown kibble"
+    },
+    {
+      "name": "spin",
+      "group": "reward",
+      "prompt": "a blue circular arrow ring, empty centre"
+    },
+    {
+      "name": "lucky",
+      "group": "reward",
+      "prompt": "a single bright green four leaf clover"
+    },
+    {
+      "name": "milk",
+      "group": "reward",
+      "prompt": "a glass bottle of pink strawberry milk with a cap"
+    },
+    {
+      "name": "capybara",
+      "group": "animal",
+      "prompt": "a cute brown capybara sitting"
+    },
+    {
+      "name": "silhouette",
+      "group": "animal",
+      "prompt": "a solid black silhouette of a buffalo"
+    }
+  ]
+}

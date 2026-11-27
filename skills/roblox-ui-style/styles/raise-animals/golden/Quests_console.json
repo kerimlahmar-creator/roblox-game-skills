@@ -1,0 +1,781 @@
+{
+ "name": "Quests_console",
+ "theme": "skills/roblox-ui-style/styles/raise-animals/theme.json",
+ "resolution": [
+  1280,
+  720
+ ],
+ "kind": "page",
+ "children": [
+  {
+   "type": "panel",
+   "name": "Window",
+   "colour": "panel",
+   "alpha": 0.22,
+   "modal": true,
+   "shadow": false,
+   "corner": 2,
+   "size": [
+    0,
+    832,
+    0,
+    611
+   ],
+   "pos": [
+    0.5,
+    0,
+    0.5,
+    13
+   ],
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "children": [
+    {
+     "type": "frame",
+     "name": "HeaderGroup",
+     "transparent": true,
+     "canvas": true,
+     "openFade": true,
+     "size": [
+      1,
+      21,
+      0,
+      93
+     ],
+     "pos": [
+      0.5,
+      0,
+      0,
+      -8
+     ],
+     "anchor": [
+      0.5,
+      0
+     ],
+     "z": 2,
+     "overhang": true,
+     "children": [
+      {
+       "type": "panel",
+       "name": "Header",
+       "colour": "hdrPink",
+       "size": [
+        1,
+        0,
+        0,
+        83
+       ],
+       "corner": 2,
+       "children": [
+        {
+         "type": "label",
+         "text": "Quests",
+         "size": [
+          0,
+          390,
+          0,
+          44
+         ],
+         "textColour": "onDark",
+         "align": "left",
+         "textScale": 0.8,
+         "name": "Title",
+         "pos": [
+          0,
+          23,
+          0.5,
+          0
+         ],
+         "anchor": [
+          0,
+          0.5
+         ],
+         "textStroke": 3
+        },
+        {
+         "type": "button",
+         "name": "Close",
+         "colour": "red",
+         "size": [
+          0,
+          62,
+          0,
+          62
+         ],
+         "children": [
+          {
+           "type": "label",
+           "text": "X",
+           "size": [
+            1,
+            -13,
+            0,
+            39
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.85,
+           "textStroke": 3,
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ]
+          }
+         ],
+         "pos": [
+          1,
+          -10,
+          0.5,
+          0
+         ],
+         "anchor": [
+          1,
+          0.5
+         ],
+         "corner": 2,
+         "closes": true
+        }
+       ],
+       "depth": 0,
+       "lip": {
+        "height": 5,
+        "colour": "#7D1A37"
+       },
+       "rim": {
+        "width": 3,
+        "colour": "#FFFFFF",
+        "alpha": 0.6
+       },
+       "pattern": {
+        "name": "studs",
+        "colour": "#FFFFFF",
+        "opacity": 0.13,
+        "tile": 24
+       }
+      }
+     ]
+    },
+    {
+     "type": "frame",
+     "name": "Body",
+     "transparent": true,
+     "size": [
+      1,
+      -36,
+      1,
+      -111
+     ],
+     "pos": [
+      0.5,
+      0,
+      0,
+      93
+     ],
+     "anchor": [
+      0.5,
+      0
+     ],
+     "children": [
+      {
+       "type": "frame",
+       "name": "Tabs",
+       "transparent": true,
+       "size": [
+        1,
+        0,
+        0,
+        52
+       ],
+       "layout": {
+        "type": "list",
+        "dir": "x",
+        "gap": 21,
+        "align": "center"
+       },
+       "children": [
+        {
+         "type": "button",
+         "name": "Daily",
+         "colour": "green",
+         "size": [
+          0,
+          221,
+          0,
+          52
+         ],
+         "children": [],
+         "text": "Daily",
+         "textScale": 0.8,
+         "textStroke": 4,
+         "captionSize": [
+          1,
+          -23,
+          0,
+          39
+         ],
+         "captionPos": [
+          0.5,
+          0,
+          0.5,
+          0
+         ],
+         "captionAnchor": [
+          0.5,
+          0.5
+         ],
+         "depth": 0,
+         "corner": 2,
+         "lip": {
+          "height": 5,
+          "colour": "#4E9C2C"
+         },
+         "rim": {
+          "width": 3,
+          "colour": "#FFFFFF",
+          "alpha": 0.6
+         },
+         "sheen": {
+          "image": "gloss",
+          "colour": "#E7FCD9",
+          "alpha": 0.8
+         },
+         "pattern": {
+          "name": "studs",
+          "colour": "#FFFFFF",
+          "opacity": 0.13,
+          "tile": 24
+         }
+        },
+        {
+         "type": "button",
+         "name": "Weekly",
+         "colour": "blue",
+         "size": [
+          0,
+          221,
+          0,
+          52
+         ],
+         "children": [],
+         "text": "Weekly",
+         "textScale": 0.8,
+         "textStroke": 4,
+         "captionSize": [
+          1,
+          -23,
+          0,
+          39
+         ],
+         "captionPos": [
+          0.5,
+          0,
+          0.5,
+          0
+         ],
+         "captionAnchor": [
+          0.5,
+          0.5
+         ],
+         "depth": 0,
+         "corner": 2,
+         "lip": {
+          "height": 5,
+          "colour": "#26529B"
+         },
+         "rim": {
+          "width": 3,
+          "colour": "#FFFFFF",
+          "alpha": 0.6
+         },
+         "sheen": {
+          "image": "gloss",
+          "colour": "#DAE8FB",
+          "alpha": 0.8
+         },
+         "pattern": {
+          "name": "studs",
+          "colour": "#FFFFFF",
+          "opacity": 0.13,
+          "tile": 24
+         }
+        }
+       ]
+      },
+      {
+       "type": "panel",
+       "name": "Quest",
+       "colour": "slot",
+       "alpha": 0.15,
+       "shadow": false,
+       "corner": 2,
+       "size": [
+        1,
+        0,
+        0,
+        151
+       ],
+       "children": [
+        {
+         "type": "label",
+         "text": "Run in special weather",
+         "size": [
+          0.7,
+          0,
+          0,
+          30
+         ],
+         "textColour": "onDark",
+         "align": "center",
+         "textScale": 0.8,
+         "pos": [
+          0.5,
+          0,
+          0,
+          8
+         ],
+         "anchor": [
+          0.5,
+          0
+         ],
+         "textStroke": 3
+        },
+        {
+         "type": "label",
+         "text": "Finish a run while a weather is active",
+         "size": [
+          0.66,
+          0,
+          0,
+          30
+         ],
+         "textColour": "inkSoft",
+         "align": "center",
+         "textScale": 0.8,
+         "pos": [
+          0.5,
+          0,
+          0,
+          46
+         ],
+         "anchor": [
+          0.5,
+          0
+         ],
+         "textStroke": 0
+        },
+        {
+         "type": "button",
+         "name": "Status",
+         "colour": "grey",
+         "size": [
+          0,
+          157,
+          0,
+          44
+         ],
+         "children": [],
+         "text": "In Progress",
+         "textScale": 0.8,
+         "textStroke": 4,
+         "captionSize": [
+          1,
+          -23,
+          0,
+          39
+         ],
+         "captionPos": [
+          0.5,
+          0,
+          0.5,
+          0
+         ],
+         "captionAnchor": [
+          0.5,
+          0.5
+         ],
+         "depth": 0,
+         "corner": 2,
+         "lip": {
+          "height": 5,
+          "colour": "#585858"
+         },
+         "rim": {
+          "width": 3,
+          "colour": "#FFFFFF",
+          "alpha": 0.6
+         },
+         "pattern": {
+          "name": "studs",
+          "colour": "#FFFFFF",
+          "opacity": 0.13,
+          "tile": 24
+         },
+         "pos": [
+          0,
+          13,
+          1,
+          -10
+         ],
+         "anchor": [
+          0,
+          1
+         ]
+        },
+        {
+         "type": "label",
+         "text": "Progress 0/1",
+         "size": [
+          0,
+          312,
+          0,
+          30
+         ],
+         "textColour": "onDark",
+         "align": "left",
+         "textScale": 0.8,
+         "pos": [
+          0,
+          188,
+          1,
+          -37
+         ],
+         "anchor": [
+          0,
+          1
+         ],
+         "textStroke": 3
+        },
+        {
+         "type": "frame",
+         "name": "Track",
+         "colour": "slot",
+         "size": [
+          0,
+          325,
+          0,
+          16
+         ],
+         "corner": 0.5,
+         "children": [
+          {
+           "type": "frame",
+           "name": "Fill",
+           "colour": "green",
+           "size": [
+            0.0,
+            0,
+            1,
+            0
+           ],
+           "corner": 0.5,
+           "outline": false
+          }
+         ],
+         "pos": [
+          0,
+          188,
+          1,
+          -13
+         ],
+         "anchor": [
+          0,
+          1
+         ]
+        },
+        {
+         "type": "frame",
+         "name": "IconSlot",
+         "transparent": true,
+         "size": [
+          0,
+          52,
+          0,
+          52
+         ],
+         "pos": [
+          1,
+          -29,
+          1,
+          -48
+         ],
+         "anchor": [
+          1,
+          1
+         ]
+        },
+        {
+         "type": "label",
+         "text": "20K$",
+         "size": [
+          0,
+          104,
+          0,
+          30
+         ],
+         "textColour": "onDark",
+         "align": "center",
+         "textScale": 0.8,
+         "pos": [
+          1,
+          -8,
+          1,
+          -8
+         ],
+         "anchor": [
+          1,
+          1
+         ],
+         "textStroke": 3
+        }
+       ]
+      },
+      {
+       "type": "panel",
+       "name": "Quest",
+       "colour": "slot",
+       "alpha": 0.15,
+       "shadow": false,
+       "corner": 2,
+       "size": [
+        1,
+        0,
+        0,
+        151
+       ],
+       "children": [
+        {
+         "type": "label",
+         "text": "Ride 6,000 studs",
+         "size": [
+          0.7,
+          0,
+          0,
+          30
+         ],
+         "textColour": "onDark",
+         "align": "center",
+         "textScale": 0.8,
+         "pos": [
+          0.5,
+          0,
+          0,
+          8
+         ],
+         "anchor": [
+          0.5,
+          0
+         ],
+         "textStroke": 3
+        },
+        {
+         "type": "label",
+         "text": "Go the distance",
+         "size": [
+          0.66,
+          0,
+          0,
+          30
+         ],
+         "textColour": "inkSoft",
+         "align": "center",
+         "textScale": 0.8,
+         "pos": [
+          0.5,
+          0,
+          0,
+          46
+         ],
+         "anchor": [
+          0.5,
+          0
+         ],
+         "textStroke": 0
+        },
+        {
+         "type": "button",
+         "name": "Status",
+         "colour": "grey",
+         "size": [
+          0,
+          157,
+          0,
+          44
+         ],
+         "children": [],
+         "text": "In Progress",
+         "textScale": 0.8,
+         "textStroke": 4,
+         "captionSize": [
+          1,
+          -23,
+          0,
+          39
+         ],
+         "captionPos": [
+          0.5,
+          0,
+          0.5,
+          0
+         ],
+         "captionAnchor": [
+          0.5,
+          0.5
+         ],
+         "depth": 0,
+         "corner": 2,
+         "lip": {
+          "height": 5,
+          "colour": "#585858"
+         },
+         "rim": {
+          "width": 3,
+          "colour": "#FFFFFF",
+          "alpha": 0.6
+         },
+         "pattern": {
+          "name": "studs",
+          "colour": "#FFFFFF",
+          "opacity": 0.13,
+          "tile": 24
+         },
+         "pos": [
+          0,
+          13,
+          1,
+          -10
+         ],
+         "anchor": [
+          0,
+          1
+         ]
+        },
+        {
+         "type": "label",
+         "text": "Progress 2400/6000",
+         "size": [
+          0,
+          312,
+          0,
+          30
+         ],
+         "textColour": "onDark",
+         "align": "left",
+         "textScale": 0.8,
+         "pos": [
+          0,
+          188,
+          1,
+          -37
+         ],
+         "anchor": [
+          0,
+          1
+         ],
+         "textStroke": 3
+        },
+        {
+         "type": "frame",
+         "name": "Track",
+         "colour": "slot",
+         "size": [
+          0,
+          325,
+          0,
+          16
+         ],
+         "corner": 0.5,
+         "children": [
+          {
+           "type": "frame",
+           "name": "Fill",
+           "colour": "green",
+           "size": [
+            0.4,
+            0,
+            1,
+            0
+           ],
+           "corner": 0.5,
+           "outline": false
+          }
+         ],
+         "pos": [
+          0,
+          188,
+          1,
+          -13
+         ],
+         "anchor": [
+          0,
+          1
+         ]
+        },
+        {
+         "type": "frame",
+         "name": "IconSlot",
+         "transparent": true,
+         "size": [
+          0,
+          52,
+          0,
+          52
+         ],
+         "pos": [
+          1,
+          -29,
+          1,
+          -48
+         ],
+         "anchor": [
+          1,
+          1
+         ]
+        },
+        {
+         "type": "label",
+         "text": "x2",
+         "size": [
+          0,
+          104,
+          0,
+          30
+         ],
+         "textColour": "onDark",
+         "align": "center",
+         "textScale": 0.8,
+         "pos": [
+          1,
+          -8,
+          1,
+          -8
+         ],
+         "anchor": [
+          1,
+          1
+         ],
+         "textStroke": 3
+        }
+       ]
+      }
+     ],
+     "layout": {
+      "type": "list",
+      "dir": "y",
+      "gap": 13,
+      "align": "start"
+     }
+    }
+   ]
+  }
+ ],
+ "device": "console",
+ "page": "Quests"
+}
